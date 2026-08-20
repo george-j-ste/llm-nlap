@@ -1,6 +1,6 @@
-# LLM-NLAP — LLM-based Next Locality and Activity Prediction
+# LLM-NLAP: LLM-based Next Locality and Activity Prediction
 
-The script prompts a large language model to predict a user's **next (locality, activity) pair** 
+The script prompts a large language model to predict a user's next (locality, activity) pair 
 from their past check-in history, and scores the predictions with Acc@1/3/5 and MRR.
 
 Localities are 8-digit [Plus Code](https://maps.google.com/pluscodes/) grid cells
