@@ -1,0 +1,3872 @@
+loc_act_combo_id,locality_code,activity
+1,87G7HRWQ+,Electronics Store
+2,87G7HVM2+,Neighborhood
+3,87G7HVX2+,College Academic Building
+4,87G7HWF6+,Beach
+5,87G7HWM7+,Medical Center
+6,87G7HWRM+,Beach
+7,87G7HXFX+,Home (private)
+8,87G7HXGX+,Bus Station
+9,87G7JQQM+,Office
+10,87G7JR2X+,University
+11,87G7JR4C+,General College & University
+12,87G7JR4C+,Office
+13,87G7JR6R+,Sushi Restaurant
+14,87G7JR6W+,Other Great Outdoors
+15,87G7JRCG+,Other Great Outdoors
+16,87G7JRCG+,Road
+17,87G7JRCH+,Other Great Outdoors
+18,87G7JRGG+,Movie Theater
+19,87G7JRP3+,Bridge
+20,87G7JV5F+,Road
+21,87G7JV69+,Coffee Shop
+22,87G7JV6R+,Road
+23,87G7JV6V+,Road
+24,87G7JVJR+,Gym / Fitness Center
+25,87G7JVPV+,Medical Center
+26,87G7JVR5+,Bridge
+27,87G7JW2P+,Bridge
+28,87G7JW54+,Home (private)
+29,87G7JW55+,Other Great Outdoors
+30,87G7JW77+,Automotive Shop
+31,87G7JW94+,Home (private)
+32,87G7JWCF+,Post Office
+33,87G7JWF8+,Other Great Outdoors
+34,87G7JWG4+,Home (private)
+35,87G7JWG4+,Other Great Outdoors
+36,87G7JWG5+,Other Great Outdoors
+37,87G7JWG8+,Home (private)
+38,87G7JWJF+,Subway
+39,87G7JWVG+,Ferry
+40,87G7JWVG+,Train Station
+41,87G7JX44+,Bridge
+42,87G7JX5X+,Subway
+43,87G7JX6V+,Diner
+44,87G7JX7X+,Subway
+45,87G7JX7X+,Train Station
+46,87G7JX89+,Bagel Shop
+47,87G7JX99+,Food & Drink Shop
+48,87G7JX99+,Gym / Fitness Center
+49,87G7JX9R+,Coffee Shop
+50,87G7JXC9+,Bagel Shop
+51,87G7JXC9+,Food & Drink Shop
+52,87G7JXCC+,Student Center
+53,87G7JXCV+,Tanning Salon
+54,87G7JXGQ+,Home (private)
+55,87G7JXHC+,Neighborhood
+56,87G7JXHV+,Bar
+57,87G7JXJC+,Neighborhood
+58,87G7JXJF+,Neighborhood
+59,87G7JXJG+,Gym / Fitness Center
+60,87G7JXJV+,Subway
+61,87G7JXMM+,Neighborhood
+62,87G7JXMP+,Church
+63,87G7JXMP+,Donut Shop
+64,87G7JXMP+,Seafood Restaurant
+65,87G7JXMV+,Bar
+66,87G7JXMX+,Home (private)
+67,87G7JXPQ+,Subway
+68,87G7JXQX+,Historic Site
+69,87G7JXVF+,Office
+70,87G7JXVG+,Government Building
+71,87G7JXVG+,Office
+72,87G7JXVJ+,Scenic Lookout
+73,87G7JXWH+,Art Gallery
+74,87G7JXWH+,Medical Center
+75,87G7JXWP+,Neighborhood
+76,87G7JXWQ+,Neighborhood
+77,87G7MQ7Q+,City
+78,87G7MQ7Q+,Neighborhood
+79,87G7MQ8M+,Train Station
+80,87G7MQJQ+,Church
+81,87G7MR5H+,Clothing Store
+82,87G7MR5H+,Office
+83,87G7MR5J+,Movie Theater
+84,87G7MR6H+,Mall
+85,87G7MRP8+,Airport
+86,87G7MRQC+,Airport
+87,87G7MRWF+,Airport
+88,87G7MV5M+,Residential Building (Apartment / Condo)
+89,87G7MV6M+,Gas Station / Garage
+90,87G7MV6M+,Gym / Fitness Center
+91,87G7MV6M+,Light Rail
+92,87G7MV6V+,Department Store
+93,87G7MV7V+,Electronics Store
+94,87G7MV8J+,Gym / Fitness Center
+95,87G7MV8V+,Spa / Massage
+96,87G7MVCV+,Light Rail
+97,87G7MVFQ+,City
+98,87G7MVFQ+,Other Great Outdoors
+99,87G7MVHX+,Train Station
+100,87G7MVJP+,Park
+101,87G7MW3V+,Ferry
+102,87G7MWM2+,Convenience Store
+103,87G7MWP3+,Light Rail
+104,87G7MWPH+,Harbor / Marina
+105,87G7MWR7+,Light Rail
+106,87G7MWXC+,Light Rail
+107,87G7MX3W+,Subway
+108,87G7MX4R+,Food & Drink Shop
+109,87G7MX4R+,Office
+110,87G7MX4V+,Deli / Bodega
+111,87G7MX4V+,Other Great Outdoors
+112,87G7MX4V+,Professional & Other Places
+113,87G7MXCQ+,Furniture / Home Store
+114,87G7MXF4+,Ferry
+115,87G7MXFM+,Food & Drink Shop
+116,87G7MXRM+,Other Great Outdoors
+117,87G7MXVP+,Bridge
+118,87G7MXWQ+,Ferry
+119,87G7MXXP+,Ferry
+120,87G7PPCJ+,Gym / Fitness Center
+121,87G7PPWP+,Government Building
+122,87G7PPWQ+,Coffee Shop
+123,87G7PPWQ+,Train Station
+124,87G7PQ98+,Road
+125,87G7PQC9+,Road
+126,87G7PQFG+,Neighborhood
+127,87G7PQFQ+,Home (private)
+128,87G7PQG4+,Road
+129,87G7PQG6+,Road
+130,87G7PQHG+,Road
+131,87G7PQHH+,Building
+132,87G7PQJ7+,Neighborhood
+133,87G7PQJH+,Building
+134,87G7PQJJ+,College Academic Building
+135,87G7PQP8+,Neighborhood
+136,87G7PQQ8+,Neighborhood
+137,87G7PQQJ+,Road
+138,87G7PQRM+,Park
+139,87G7PQVP+,Park
+140,87G7PQWC+,Zoo
+141,87G7PQWM+,Park
+142,87G7PQWP+,Park
+143,87G7PQXM+,Park
+144,87G7PQXM+,Road
+145,87G7PQXP+,Gas Station / Garage
+146,87G7PQXQ+,Cemetery
+147,87G7PQXR+,Cemetery
+148,87G7PR35+,Train Station
+149,87G7PR37+,Hotel
+150,87G7PR4X+,Road
+151,87G7PR9F+,Home (private)
+152,87G7PRJ2+,Hardware Store
+153,87G7PRJG+,City
+154,87G7PRJG+,Other Great Outdoors
+155,87G7PRJH+,Bar
+156,87G7PRMH+,Stadium
+157,87G7PRMP+,Train Station
+158,87G7PRPF+,Neighborhood
+159,87G7PRPX+,Stadium
+160,87G7PRQV+,Train Station
+161,87G7PRRF+,University
+162,87G7PRVJ+,Trade School
+163,87G7PRVV+,Deli / Bodega
+164,87G7PRWP+,College Academic Building
+165,87G7PRWP+,Gas Station / Garage
+166,87G7PRWW+,Spanish Restaurant
+167,87G7PRWW+,Tattoo Parlor
+168,87G7PRXH+,Train Station
+169,87G7PVW7+,Department Store
+170,87G7PVW7+,Medical Center
+171,87G7PW32+,Fried Chicken Joint
+172,87G7PW56+,University
+173,87G7PW66+,University
+174,87G7PW6V+,Light Rail
+175,87G7PW78+,Home (private)
+176,87G7PWCR+,Home (private)
+177,87G7PWF8+,Park
+178,87G7PWGX+,Gym / Fitness Center
+179,87G7PWGX+,Pizza Place
+180,87G7PWHX+,Bar
+181,87G7PWJP+,Gym / Fitness Center
+182,87G7PWJP+,Plaza
+183,87G7PWJP+,Train Station
+184,87G7PWJQ+,Bus Station
+185,87G7PWJQ+,Train Station
+186,87G7PWJR+,Home (private)
+187,87G7PWMP+,Plaza
+188,87G7PWMR+,Road
+189,87G7PWQM+,Road
+190,87G7PWRW+,Neighborhood
+191,87G7PWVW+,Neighborhood
+192,87G7PWVX+,Food & Drink Shop
+193,87G7PWWX+,Neighborhood
+194,87G7PWXX+,Residential Building (Apartment / Condo)
+195,87G7PX2P+,Coffee Shop
+196,87G7PX2P+,Ferry
+197,87G7PX2P+,Subway
+198,87G7PX3M+,Park
+199,87G7PX3P+,Park
+200,87G7PX3P+,Subway
+201,87G7PX3Q+,Bar
+202,87G7PX3Q+,Home (private)
+203,87G7PX3Q+,Mexican Restaurant
+204,87G7PX3R+,Residential Building (Apartment / Condo)
+205,87G7PX3V+,Ferry
+206,87G7PX4P+,Office
+207,87G7PX4P+,Parking
+208,87G7PX4P+,University
+209,87G7PX4Q+,Financial or Legal Service
+210,87G7PX4Q+,Gym / Fitness Center
+211,87G7PX4Q+,Office
+212,87G7PX4Q+,University
+213,87G7PX4R+,Building
+214,87G7PX4R+,Drugstore / Pharmacy
+215,87G7PX4R+,Gym / Fitness Center
+216,87G7PX4R+,Office
+217,87G7PX4R+,Subway
+218,87G7PX4V+,Deli / Bodega
+219,87G7PX4W+,Gym / Fitness Center
+220,87G7PX4W+,Harbor / Marina
+221,87G7PX4X+,Beer Garden
+222,87G7PX5P+,Gym / Fitness Center
+223,87G7PX5P+,Residential Building (Apartment / Condo)
+224,87G7PX5P+,Subway
+225,87G7PX5Q+,Bar
+226,87G7PX5Q+,Coffee Shop
+227,87G7PX5Q+,Office
+228,87G7PX5Q+,Park
+229,87G7PX5R+,American Restaurant
+230,87G7PX5R+,Building
+231,87G7PX5R+,Food & Drink Shop
+232,87G7PX5R+,Office
+233,87G7PX5V+,Bookstore
+234,87G7PX5V+,Building
+235,87G7PX5V+,Coffee Shop
+236,87G7PX5V+,Deli / Bodega
+237,87G7PX5V+,Gym / Fitness Center
+238,87G7PX5V+,Italian Restaurant
+239,87G7PX5V+,Mexican Restaurant
+240,87G7PX5W+,Bar
+241,87G7PX5W+,Building
+242,87G7PX5W+,Food & Drink Shop
+243,87G7PX6P+,Historic Site
+244,87G7PX6Q+,Building
+245,87G7PX6Q+,Coffee Shop
+246,87G7PX6Q+,Department Store
+247,87G7PX6Q+,Office
+248,87G7PX6Q+,Post Office
+249,87G7PX6R+,Arcade
+250,87G7PX6R+,Bank
+251,87G7PX6R+,Bar
+252,87G7PX6R+,Building
+253,87G7PX6R+,Coffee Shop
+254,87G7PX6R+,Cuban Restaurant
+255,87G7PX6R+,Electronics Store
+256,87G7PX6R+,Subway
+257,87G7PX6V+,Coffee Shop
+258,87G7PX6V+,Deli / Bodega
+259,87G7PX6V+,Donut Shop
+260,87G7PX6V+,University
+261,87G7PX6X+,Government Building
+262,87G7PX76+,Bar
+263,87G7PX7M+,BBQ Joint
+264,87G7PX7M+,Burger Joint
+265,87G7PX7M+,Coffee Shop
+266,87G7PX7M+,Movie Theater
+267,87G7PX7M+,Plaza
+268,87G7PX7P+,Office
+269,87G7PX7Q+,Café
+270,87G7PX7Q+,Coffee Shop
+271,87G7PX7Q+,Office
+272,87G7PX7Q+,Post Office
+273,87G7PX7Q+,Train Station
+274,87G7PX7R+,Café
+275,87G7PX7R+,Coffee Shop
+276,87G7PX7R+,Gym / Fitness Center
+277,87G7PX7R+,Sandwich Place
+278,87G7PX7R+,Subway
+279,87G7PX7V+,City
+280,87G7PX7V+,Government Building
+281,87G7PX7V+,Neighborhood
+282,87G7PX7V+,Office
+283,87G7PX7V+,Other Great Outdoors
+284,87G7PX7V+,Park
+285,87G7PX7W+,Subway
+286,87G7PX7X+,Government Building
+287,87G7PX82+,Light Rail
+288,87G7PX83+,Beer Garden
+289,87G7PX88+,Light Rail
+290,87G7PX88+,Subway
+291,87G7PX8P+,Burger Joint
+292,87G7PX8P+,Gym / Fitness Center
+293,87G7PX8Q+,Food & Drink Shop
+294,87G7PX8Q+,Gym / Fitness Center
+295,87G7PX8Q+,Movie Theater
+296,87G7PX8R+,Bar
+297,87G7PX8R+,Coffee Shop
+298,87G7PX8X+,Bar
+299,87G7PX8X+,Music Venue
+300,87G7PX94+,Bar
+301,87G7PX94+,Drugstore / Pharmacy
+302,87G7PX94+,Train Station
+303,87G7PX95+,Coffee Shop
+304,87G7PX98+,Gym / Fitness Center
+305,87G7PX98+,Office
+306,87G7PX9Q+,Community College
+307,87G7PX9R+,American Restaurant
+308,87G7PX9R+,Breakfast Spot
+309,87G7PX9R+,Chinese Restaurant
+310,87G7PX9R+,Neighborhood
+311,87G7PX9W+,Arts & Crafts Store
+312,87G7PX9W+,Bar
+313,87G7PX9W+,Clothing Store
+314,87G7PX9W+,Gym / Fitness Center
+315,87G7PX9W+,Hotel
+316,87G7PX9W+,Music Venue
+317,87G7PX9X+,Clothing Store
+318,87G7PX9X+,Gym / Fitness Center
+319,87G7PX9X+,Hotel
+320,87G7PX9X+,Neighborhood
+321,87G7PX9X+,Office
+322,87G7PX9X+,Performing Arts Venue
+323,87G7PX9X+,Road
+324,87G7PX9X+,Subway
+325,87G7PXC4+,Bar
+326,87G7PXC4+,Building
+327,87G7PXC4+,Coffee Shop
+328,87G7PXC4+,Event Space
+329,87G7PXC4+,Taxi
+330,87G7PXC8+,Office
+331,87G7PXC9+,Office
+332,87G7PXCQ+,Italian Restaurant
+333,87G7PXCR+,Chinese Restaurant
+334,87G7PXCV+,Office
+335,87G7PXCW+,Coffee Shop
+336,87G7PXCW+,Gym / Fitness Center
+337,87G7PXCW+,Hotel
+338,87G7PXCX+,Gym / Fitness Center
+339,87G7PXF3+,Bar
+340,87G7PXF6+,Food & Drink Shop
+341,87G7PXF6+,Miscellaneous Shop
+342,87G7PXFR+,Office
+343,87G7PXFV+,Office
+344,87G7PXFW+,Italian Restaurant
+345,87G7PXFW+,Restaurant
+346,87G7PXFX+,Clothing Store
+347,87G7PXFX+,Coffee Shop
+348,87G7PXFX+,Electronics Store
+349,87G7PXG6+,Mall
+350,87G7PXG6+,Movie Theater
+351,87G7PXG8+,Coffee Shop
+352,87G7PXG8+,Light Rail
+353,87G7PXG8+,Plaza
+354,87G7PXG8+,Subway
+355,87G7PXG9+,Asian Restaurant
+356,87G7PXGH+,Bridge
+357,87G7PXGH+,Road
+358,87G7PXGR+,Bar
+359,87G7PXGR+,Office
+360,87G7PXGV+,Bar
+361,87G7PXGV+,Coffee Shop
+362,87G7PXGV+,General Entertainment
+363,87G7PXGV+,Office
+364,87G7PXGV+,Paper / Office Supplies Store
+365,87G7PXGV+,Sandwich Place
+366,87G7PXGW+,American Restaurant
+367,87G7PXGW+,Convenience Store
+368,87G7PXGW+,Diner
+369,87G7PXGW+,Park
+370,87G7PXGW+,Road
+371,87G7PXGW+,Subway
+372,87G7PXGX+,American Restaurant
+373,87G7PXGX+,Italian Restaurant
+374,87G7PXGX+,Snack Place
+375,87G7PXH2+,Home (private)
+376,87G7PXH3+,American Restaurant
+377,87G7PXH3+,City
+378,87G7PXH3+,Park
+379,87G7PXH4+,American Restaurant
+380,87G7PXH4+,Other Great Outdoors
+381,87G7PXH5+,Food & Drink Shop
+382,87G7PXH5+,Neighborhood
+383,87G7PXH6+,Road
+384,87G7PXHQ+,Bar
+385,87G7PXHQ+,Harbor / Marina
+386,87G7PXHQ+,Parking
+387,87G7PXHR+,Office
+388,87G7PXHV+,Bar
+389,87G7PXHV+,Chinese Restaurant
+390,87G7PXHV+,Coffee Shop
+391,87G7PXHV+,Donut Shop
+392,87G7PXHV+,Food & Drink Shop
+393,87G7PXHV+,Gym / Fitness Center
+394,87G7PXHV+,Mexican Restaurant
+395,87G7PXHV+,Office
+396,87G7PXHV+,Park
+397,87G7PXHV+,Soup Place
+398,87G7PXHW+,American Restaurant
+399,87G7PXHW+,Dessert Shop
+400,87G7PXHW+,Office
+401,87G7PXHX+,Bar
+402,87G7PXHX+,Caribbean Restaurant
+403,87G7PXHX+,Pizza Place
+404,87G7PXHX+,Vietnamese Restaurant
+405,87G7PXJ7+,Department Store
+406,87G7PXJ9+,Park
+407,87G7PXJQ+,Harbor / Marina
+408,87G7PXJQ+,Park
+409,87G7PXJR+,Bar
+410,87G7PXJR+,Office
+411,87G7PXJR+,Recycling Facility
+412,87G7PXJW+,Bakery
+413,87G7PXJW+,Bar
+414,87G7PXJW+,Coffee Shop
+415,87G7PXJW+,Food & Drink Shop
+416,87G7PXJW+,Gastropub
+417,87G7PXJW+,Ice Cream Shop
+418,87G7PXJW+,Tea Room
+419,87G7PXJX+,American Restaurant
+420,87G7PXJX+,Bagel Shop
+421,87G7PXJX+,Bar
+422,87G7PXJX+,Falafel Restaurant
+423,87G7PXJX+,Movie Theater
+424,87G7PXJX+,Neighborhood
+425,87G7PXJX+,Pizza Place
+426,87G7PXJX+,Subway
+427,87G7PXM6+,Bank
+428,87G7PXMC+,Light Rail
+429,87G7PXMC+,Train Station
+430,87G7PXMF+,Ferry
+431,87G7PXMQ+,Gym / Fitness Center
+432,87G7PXMR+,Bar
+433,87G7PXMV+,Bar
+434,87G7PXMV+,Coffee Shop
+435,87G7PXMV+,Diner
+436,87G7PXMV+,Subway
+437,87G7PXMW+,Bar
+438,87G7PXMW+,Coffee Shop
+439,87G7PXMW+,Gastropub
+440,87G7PXMW+,Mexican Restaurant
+441,87G7PXMW+,Music Venue
+442,87G7PXMW+,Neighborhood
+443,87G7PXMW+,Performing Arts Venue
+444,87G7PXMX+,Bar
+445,87G7PXMX+,Coffee Shop
+446,87G7PXMX+,Mexican Restaurant
+447,87G7PXMX+,Neighborhood
+448,87G7PXP7+,Food & Drink Shop
+449,87G7PXP9+,Drugstore / Pharmacy
+450,87G7PXP9+,Gym / Fitness Center
+451,87G7PXPC+,Train Station
+452,87G7PXPF+,Ferry
+453,87G7PXPQ+,Bar
+454,87G7PXPR+,Bar
+455,87G7PXPV+,Cupcake Shop
+456,87G7PXPV+,Gastropub
+457,87G7PXPV+,Park
+458,87G7PXPX+,Bar
+459,87G7PXPX+,Italian Restaurant
+460,87G7PXQ8+,Bar
+461,87G7PXQ9+,Bar
+462,87G7PXQ9+,Burger Joint
+463,87G7PXQ9+,Other Great Outdoors
+464,87G7PXQC+,Hotel
+465,87G7PXQF+,Bar
+466,87G7PXQR+,Hotel
+467,87G7PXQR+,Mexican Restaurant
+468,87G7PXQV+,Bar
+469,87G7PXQV+,French Restaurant
+470,87G7PXQV+,Office
+471,87G7PXQW+,Bar
+472,87G7PXQW+,Burger Joint
+473,87G7PXQW+,Coffee Shop
+474,87G7PXQW+,Subway
+475,87G7PXQW+,Train Station
+476,87G7PXQW+,Vegetarian / Vegan Restaurant
+477,87G7PXQX+,Bar
+478,87G7PXQX+,Cuban Restaurant
+479,87G7PXQX+,Gym / Fitness Center
+480,87G7PXQX+,Mexican Restaurant
+481,87G7PXQX+,Office
+482,87G7PXQX+,Student Center
+483,87G7PXQX+,Subway
+484,87G7PXR9+,Bar
+485,87G7PXR9+,Coffee Shop
+486,87G7PXRR+,Bar
+487,87G7PXRR+,Beer Garden
+488,87G7PXRR+,Hotel
+489,87G7PXRR+,Office
+490,87G7PXRV+,American Restaurant
+491,87G7PXRV+,Asian Restaurant
+492,87G7PXRV+,Bar
+493,87G7PXRV+,Burger Joint
+494,87G7PXRV+,Coffee Shop
+495,87G7PXRV+,Electronics Store
+496,87G7PXRV+,Event Space
+497,87G7PXRV+,Food & Drink Shop
+498,87G7PXRV+,Hotel
+499,87G7PXRV+,Mexican Restaurant
+500,87G7PXRV+,Neighborhood
+501,87G7PXRV+,Office
+502,87G7PXRV+,Seafood Restaurant
+503,87G7PXRW+,Bar
+504,87G7PXRW+,Coffee Shop
+505,87G7PXRW+,Food & Drink Shop
+506,87G7PXRW+,Hotel
+507,87G7PXRW+,Italian Restaurant
+508,87G7PXRW+,Market
+509,87G7PXRW+,Moving Target
+510,87G7PXRW+,Office
+511,87G7PXRX+,Building
+512,87G7PXRX+,Burger Joint
+513,87G7PXRX+,Office
+514,87G7PXRX+,Sandwich Place
+515,87G7PXV9+,City
+516,87G7PXV9+,Neighborhood
+517,87G7PXVC+,Gym / Fitness Center
+518,87G7PXVR+,Office
+519,87G7PXVV+,Bar
+520,87G7PXVV+,Gym / Fitness Center
+521,87G7PXVV+,Music Venue
+522,87G7PXVV+,Office
+523,87G7PXVV+,Pizza Place
+524,87G7PXVV+,Scenic Lookout
+525,87G7PXVW+,Bar
+526,87G7PXVW+,Deli / Bodega
+527,87G7PXVW+,Medical Center
+528,87G7PXVX+,Bar
+529,87G7PXVX+,Building
+530,87G7PXVX+,Home (private)
+531,87G7PXVX+,Theater
+532,87G7PXW2+,Coffee Shop
+533,87G7PXWG+,Home (private)
+534,87G7PXWR+,Gym / Fitness Center
+535,87G7PXWV+,American Restaurant
+536,87G7PXWV+,Park
+537,87G7PXX2+,Home (private)
+538,87G7PXX6+,Light Rail
+539,87G7PXX7+,Food & Drink Shop
+540,87G7PXX7+,Gym / Fitness Center
+541,87G7PXXR+,Gym / Fitness Center
+542,87G7PXXR+,Harbor / Marina
+543,87G7PXXW+,Bar
+544,87G7PXXW+,Office
+545,87G7QPVV+,Food & Drink Shop
+546,87G7QPVV+,Movie Theater
+547,87G7QQ3G+,Home (private)
+548,87G7QQ3P+,Fast Food Restaurant
+549,87G7QQ47+,Home (private)
+550,87G7QQ5R+,General Travel
+551,87G7QQ7M+,Other Great Outdoors
+552,87G7QQ8J+,Food & Drink Shop
+553,87G7QQ8W+,Neighborhood
+554,87G7QQ9R+,Residential Building (Apartment / Condo)
+555,87G7QQC8+,City
+556,87G7QQC9+,City
+557,87G7QQH8+,Residential Building (Apartment / Condo)
+558,87G7QQMG+,Home (private)
+559,87G7QQRX+,Home (private)
+560,87G7QQVX+,Train Station
+561,87G7QQWX+,Food & Drink Shop
+562,87G7QR2M+,Parking
+563,87G7QR2P+,Diner
+564,87G7QR32+,Road
+565,87G7QR34+,Road
+566,87G7QR89+,Light Rail
+567,87G7QR8M+,Home (private)
+568,87G7QR92+,Hotel
+569,87G7QR92+,Residential Building (Apartment / Condo)
+570,87G7QR9Q+,Other Great Outdoors
+571,87G7QRC8+,Bank
+572,87G7QRF6+,Café
+573,87G7QRF8+,Bank
+574,87G7QRFF+,Park
+575,87G7QRFM+,Other Great Outdoors
+576,87G7QRHG+,Light Rail
+577,87G7QRJF+,Coffee Shop
+578,87G7QRP2+,Hardware Store
+579,87G7QRPF+,Medical Center
+580,87G7QRVW+,Home (private)
+581,87G7QRW3+,Library
+582,87G7QRWC+,Donut Shop
+583,87G7QRWC+,Food & Drink Shop
+584,87G7QRWF+,Home (private)
+585,87G7QV82+,School
+586,87G7QVJ5+,Home (private)
+587,87G7QVX2+,Deli / Bodega
+588,87G7QVX3+,Gym / Fitness Center
+589,87G7QVXJ+,Home (private)
+590,87G7QW6F+,Train Station
+591,87G7QWGR+,Road
+592,87G7QWPX+,Road
+593,87G7QWRH+,Home (private)
+594,87G7QWX2+,Gym / Fitness Center
+595,87G7QX2F+,Coffee Shop
+596,87G7QX2F+,School
+597,87G7QX2R+,Bar
+598,87G7QX2V+,Office
+599,87G7QX2W+,Bar
+600,87G7QX2W+,Theater
+601,87G7QX2X+,Gym / Fitness Center
+602,87G7QX39+,Movie Theater
+603,87G7QX3X+,Home (private)
+604,87G7QX3X+,Office
+605,87G7QX44+,Residential Building (Apartment / Condo)
+606,87G7QX49+,Beer Garden
+607,87G7QX4X+,Convention Center
+608,87G7QX4X+,General Entertainment
+609,87G7QX52+,Home (private)
+610,87G7QX53+,Road
+611,87G7QX54+,Road
+612,87G7QX57+,Home (private)
+613,87G7QX5H+,American Restaurant
+614,87G7QX5V+,Ferry
+615,87G7QX64+,Diner
+616,87G7QX64+,Elementary School
+617,87G7QX64+,Road
+618,87G7QX6H+,Harbor / Marina
+619,87G7QX6Q+,Road
+620,87G7QX6W+,Ferry
+621,87G7QX6X+,Residential Building (Apartment / Condo)
+622,87G7QX79+,General Travel
+623,87G7QX7G+,General Travel
+624,87G7QX7G+,Road
+625,87G7QX7X+,Ferry
+626,87G7QX7X+,Home (private)
+627,87G7QX84+,Road
+628,87G7QX94+,Mexican Restaurant
+629,87G7QX9G+,Bus Station
+630,87G7QX9G+,City
+631,87G7QX9G+,Other Great Outdoors
+632,87G7QXCC+,Bus Station
+633,87G7QXCF+,Office
+634,87G7QXCH+,Bus Station
+635,87G7QXCJ+,Bus Station
+636,87G7QXCX+,Home (private)
+637,87G7QXF6+,Fast Food Restaurant
+638,87G7QXF7+,City
+639,87G7QXF7+,Other Great Outdoors
+640,87G7QXF8+,City
+641,87G7QXF8+,Other Great Outdoors
+642,87G7QXFH+,Food & Drink Shop
+643,87G7QXFQ+,Home (private)
+644,87G7QXG7+,City
+645,87G7QXG7+,Other Great Outdoors
+646,87G7QXGQ+,Ferry
+647,87G7QXH7+,City
+648,87G7QXHG+,Professional & Other Places
+649,87G7QXHJ+,Post Office
+650,87G7QXJ7+,Residential Building (Apartment / Condo)
+651,87G7QXJH+,American Restaurant
+652,87G7QXJH+,Drugstore / Pharmacy
+653,87G7QXJH+,Other Great Outdoors
+654,87G7QXJH+,Post Office
+655,87G7QXJJ+,Post Office
+656,87G7QXJX+,Home (private)
+657,87G7QXMH+,American Restaurant
+658,87G7QXMH+,Bank
+659,87G7QXMQ+,Home (private)
+660,87G7QXP3+,American Restaurant
+661,87G7QXP3+,Mall
+662,87G7QXP3+,Movie Theater
+663,87G7QXPG+,Home (private)
+664,87G7QXQ4+,Gym / Fitness Center
+665,87G7QXQG+,Residential Building (Apartment / Condo)
+666,87G7QXR2+,Office
+667,87G7QXR4+,Food & Drink Shop
+668,87G7QXV5+,Department Store
+669,87G7QXWH+,City
+670,87G7QXXR+,Bookstore
+671,87G7RQ2W+,Gastropub
+672,87G7RQ2W+,Moving Target
+673,87G7RQ2X+,Home (private)
+674,87G7RQ32+,Electronics Store
+675,87G7RQ5R+,Café
+676,87G7RQ5R+,Train Station
+677,87G7RQ6X+,Home (private)
+678,87G7RQ7H+,Coffee Shop
+679,87G7RQ7M+,College Academic Building
+680,87G7RQ8H+,Donut Shop
+681,87G7RQ8H+,Salon / Barbershop
+682,87G7RQ8J+,Bar
+683,87G7RQ8P+,College Academic Building
+684,87G7RQ8P+,General Travel
+685,87G7RQ9Q+,Bar
+686,87G7RQCQ+,City
+687,87G7RQFP+,High School
+688,87G7RQGM+,Middle School
+689,87G7RQHV+,Bagel Shop
+690,87G7RQJX+,Home (private)
+691,87G7RQMF+,Bar
+692,87G7RQMF+,Gym / Fitness Center
+693,87G7RQMG+,Home (private)
+694,87G7RR2Q+,High School
+695,87G7RR2V+,School
+696,87G7RR34+,Automotive Shop
+697,87G7RR34+,Diner
+698,87G7RR3J+,Donut Shop
+699,87G7RR3P+,High School
+700,87G7RR3V+,School
+701,87G7RR3W+,Home (private)
+702,87G7RR44+,Food & Drink Shop
+703,87G7RR54+,Laundry Service
+704,87G7RR55+,Bakery
+705,87G7RR63+,Office
+706,87G7RR64+,Coffee Shop
+707,87G7RR64+,Convenience Store
+708,87G7RR64+,Deli / Bodega
+709,87G7RR74+,Gas Station / Garage
+710,87G7RR75+,Laundry Service
+711,87G7RR96+,Home (private)
+712,87G7RR9Q+,Church
+713,87G7RRF8+,School
+714,87G7RRFC+,College Academic Building
+715,87G7RRJ5+,Other Great Outdoors
+716,87G7RRM5+,Other Great Outdoors
+717,87G7RRQ8+,Food & Drink Shop
+718,87G7RRQ9+,Office
+719,87G7RRQV+,Gym / Fitness Center
+720,87G7RRQV+,Ice Cream Shop
+721,87G7RRRQ+,Road
+722,87G7RRRR+,Donut Shop
+723,87G7RRRR+,Food & Drink Shop
+724,87G7RRVM+,Home (private)
+725,87G7RRVQ+,Residential Building (Apartment / Condo)
+726,87G7RRVR+,Hardware Store
+727,87G7RV23+,Convenience Store
+728,87G7RV33+,Fast Food Restaurant
+729,87G7RV4J+,City
+730,87G7RV4W+,Bar
+731,87G7RV5J+,City
+732,87G7RV63+,Coffee Shop
+733,87G7RV63+,Gas Station / Garage
+734,87G7RV67+,Gas Station / Garage
+735,87G7RV7R+,Convenience Store
+736,87G7RVF7+,Department Store
+737,87G7RVG6+,Bar
+738,87G7RVG6+,Paper / Office Supplies Store
+739,87G7RVG8+,Burger Joint
+740,87G7RVH5+,Movie Theater
+741,87G7RVH5+,Sporting Goods Shop
+742,87G7RVH6+,American Restaurant
+743,87G7RVH6+,Bookstore
+744,87G7RVH7+,Arts & Crafts Store
+745,87G7RVH7+,Café
+746,87G7RVHW+,Government Building
+747,87G7RVHW+,Medical Center
+748,87G7RVHX+,Café
+749,87G7RVHX+,Train Station
+750,87G7RVJ6+,Gas Station / Garage
+751,87G7RVJ7+,Food & Drink Shop
+752,87G7RVJ9+,Train Station
+753,87G7RVP6+,Cemetery
+754,87G7RVPM+,Bus Station
+755,87G7RVPP+,Breakfast Spot
+756,87G7RVPP+,Bus Station
+757,87G7RVQJ+,Home (private)
+758,87G7RVVX+,Food & Drink Shop
+759,87G7RVWQ+,Bowling Alley
+760,87G7RW5J+,Mall
+761,87G7RW69+,Parking
+762,87G7RW6J+,Stadium
+763,87G7RW7G+,Stadium
+764,87G7RW8F+,Racetrack
+765,87G7RW8G+,Building
+766,87G7RW8G+,Food
+767,87G7RW9F+,College Stadium
+768,87G7RWH5+,Hardware Store
+769,87G7RWV4+,Home (private)
+770,87G7RX2F+,Road
+771,87G7RX2P+,High School
+772,87G7RX2Q+,Gas Station / Garage
+773,87G7RX2X+,Home (private)
+774,87G7RX2X+,Park
+775,87G7RX3V+,Ice Cream Shop
+776,87G7RX3V+,Other Great Outdoors
+777,87G7RX3V+,Parking
+778,87G7RX3V+,Road
+779,87G7RX4M+,Road
+780,87G7RX4Q+,Road
+781,87G7RX5X+,Drugstore / Pharmacy
+782,87G7RX6V+,Other Great Outdoors
+783,87G7RX6W+,Bank
+784,87G7RX7P+,Department Store
+785,87G7RX7Q+,American Restaurant
+786,87G7RX7V+,Cemetery
+787,87G7RX7W+,Cemetery
+788,87G7RX7X+,Building
+789,87G7RX7X+,Moving Target
+790,87G7RX7X+,Office
+791,87G7RX8W+,City
+792,87G7RX9W+,Other Great Outdoors
+793,87G7RX9X+,Fast Food Restaurant
+794,87G7RXMQ+,Bus Station
+795,87G7VQ3G+,Home (private)
+796,87G7VQ6C+,Gym / Fitness Center
+797,87G7VQ7C+,Gym / Fitness Center
+798,87G7VQ8X+,College Academic Building
+799,87G7VQJQ+,Food & Drink Shop
+800,87G7VQJR+,Road
+801,87G7VQMQ+,Food & Drink Shop
+802,87G7VQPP+,Electronics Store
+803,87G7VQQP+,Gym / Fitness Center
+804,87G7VQQX+,Home (private)
+805,87G7VQRQ+,Home (private)
+806,87G7VR62+,College Academic Building
+807,87G7VR62+,University
+808,87G7VR63+,College Academic Building
+809,87G7VR73+,Student Center
+810,87G7VR84+,College Academic Building
+811,87G7VRC2+,College Academic Building
+812,87G7VRC9+,Bar
+813,87G7VRVW+,Home (private)
+814,87G7VV25+,Home (private)
+815,87G7VV36+,Bar
+816,87G7VV52+,Bar
+817,87G7VV5C+,Home (private)
+818,87G7VV7F+,Bus Station
+819,87G7VV8V+,Home (private)
+820,87G7VV8X+,Department Store
+821,87G7VVC5+,Home (private)
+822,87G7VVCP+,Bar
+823,87G7VVCQ+,Bar
+824,87G7VVCR+,Bar
+825,87G7VVF6+,Post Office
+826,87G7VVFR+,Post Office
+827,87G7VVHC+,Home (private)
+828,87G7VVHJ+,Home (private)
+829,87G7VVHR+,Outdoors & Recreation
+830,87G7VVQR+,General Travel
+831,87G7VVRP+,Miscellaneous Shop
+832,87G7VVVV+,Gas Station / Garage
+833,87G7VW22+,Building
+834,87G7VW78+,Home (private)
+835,87G7VW7C+,Bar
+836,87G7VW7M+,Gym / Fitness Center
+837,87G7VW7V+,Gym / Fitness Center
+838,87G7VW93+,Moving Target
+839,87G7VWC2+,Funeral Home
+840,87G7VWC2+,Residential Building (Apartment / Condo)
+841,87G7VWF4+,Home (private)
+842,87G7VWGM+,Food & Drink Shop
+843,87G7VWH7+,Food & Drink Shop
+844,87G7VWJH+,Home (private)
+845,87G7VWJV+,School
+846,87G7VWMF+,Government Building
+847,87G7VWMV+,Medical Center
+848,87G7VWMV+,School
+849,87G7VWQV+,Residential Building (Apartment / Condo)
+850,87G7VWRH+,Road
+851,87G7VWVC+,Bus Station
+852,87G7VWW3+,Chinese Restaurant
+853,87G7VWX5+,Food & Drink Shop
+854,87G7VX2W+,Food & Drink Shop
+855,87G7VX38+,Seafood Restaurant
+856,87G7VX3G+,Home (private)
+857,87G7VX62+,Automotive Shop
+858,87G7VX72+,Neighborhood
+859,87G7VX92+,Food & Drink Shop
+860,87G7VX95+,Office
+861,87G7VXG6+,Food & Drink Shop
+862,87G7VXH3+,Medical Center
+863,87G7VXP4+,City
+864,87G7VXP4+,Neighborhood
+865,87G7VXPP+,Bar
+866,87G7VXQW+,Bus Station
+867,87G7VXW8+,College Academic Building
+868,87G7VXW9+,University
+869,87G7VXWQ+,City
+870,87G7VXWR+,City
+871,87G7VXWW+,Other Great Outdoors
+872,87G7VXX6+,Department Store
+873,87G7VXXC+,College Academic Building
+874,87G7WQ5X+,Home (private)
+875,87G7WR2X+,Road
+876,87G7WR5P+,Automotive Shop
+877,87G7WR86+,Home (private)
+878,87G7WR95+,Road
+879,87G7WR9G+,Bus Station
+880,87G7WR9J+,Community College
+881,87G7WV48+,Electronics Store
+882,87G7WV4C+,Burger Joint
+883,87G7WV9C+,Home (private)
+884,87G7WVGJ+,Home (private)
+885,87G7WVGV+,Church
+886,87G7WVGV+,Home (private)
+887,87G7WVH9+,Office
+888,87G7WVHC+,Home (private)
+889,87G7WVJ9+,Bookstore
+890,87G7WVJ9+,Coffee Shop
+891,87G7WVJ9+,Convenience Store
+892,87G7WVMJ+,Convention Center
+893,87G7WVQF+,Road
+894,87G7WVQH+,Train Station
+895,87G7WVQJ+,Drugstore / Pharmacy
+896,87G7WVQJ+,Sandwich Place
+897,87G7WVW8+,Factory
+898,87G7WVW8+,Other Great Outdoors
+899,87G7WVX7+,Other Great Outdoors
+900,87G7WW2H+,Home (private)
+901,87G7WW3C+,Diner
+902,87G7WW3C+,Government Building
+903,87G7WW3Q+,Bank
+904,87G7WW4P+,Café
+905,87G7WW4P+,Miscellaneous Shop
+906,87G7WW4P+,Post Office
+907,87G7WW6G+,Beer Garden
+908,87G7WW78+,Other Great Outdoors
+909,87G7WW79+,Food & Drink Shop
+910,87G7WW7F+,Electronics Store
+911,87G7WW7R+,Food & Drink Shop
+912,87G7WW7R+,Mall
+913,87G7WW7X+,American Restaurant
+914,87G7WW87+,General Travel
+915,87G7WW87+,Other Great Outdoors
+916,87G7WW88+,General Travel
+917,87G7WW8F+,American Restaurant
+918,87G7WW8F+,Clothing Store
+919,87G7WW8F+,Food & Drink Shop
+920,87G7WW8F+,Mall
+921,87G7WW8F+,Movie Theater
+922,87G7WW8Q+,Department Store
+923,87G7WW8V+,Clothing Store
+924,87G7WW8V+,Department Store
+925,87G7WW97+,Burger Joint
+926,87G7WW97+,Other Great Outdoors
+927,87G7WW9C+,Parking
+928,87G7WW9F+,Clothing Store
+929,87G7WW9F+,Department Store
+930,87G7WW9F+,Electronics Store
+931,87G7WW9F+,Parking
+932,87G7WW9G+,Clothing Store
+933,87G7WW9M+,American Restaurant
+934,87G7WW9P+,Mexican Restaurant
+935,87G7WWF7+,Department Store
+936,87G7WWFG+,Furniture / Home Store
+937,87G7WWG3+,Diner
+938,87G7WWGJ+,Government Building
+939,87G7WWMH+,Mexican Restaurant
+940,87G7WWPJ+,City
+941,87G7WWVH+,City
+942,87G7WWWG+,Gym / Fitness Center
+943,87G7WWWH+,Coffee Shop
+944,87G7WWWJ+,Other Great Outdoors
+945,87G7WWX6+,General College & University
+946,87G7WWX8+,College Academic Building
+947,87G7WWXH+,City
+948,87G7WWXJ+,Bank
+949,87G7WWXJ+,City
+950,87G7WWXJ+,Gas Station / Garage
+951,87G7WWXJ+,Post Office
+952,87G7WWXM+,Gym / Fitness Center
+953,87G7WX2R+,Bus Station
+954,87G7WX3V+,Other Great Outdoors
+955,87G7WX49+,American Restaurant
+956,87G7WX49+,Mall
+957,87G7WX67+,Bar
+958,87G7WX67+,Post Office
+959,87G7WX69+,American Restaurant
+960,87G7WX69+,Office
+961,87G7WX6C+,Gym / Fitness Center
+962,87G7WX6F+,Factory
+963,87G7WX6F+,Office
+964,87G7WX6Q+,Home (private)
+965,87G7WX6X+,Home (private)
+966,87G7WX72+,Cuban Restaurant
+967,87G7WX72+,Gym / Fitness Center
+968,87G7WX7G+,Home (private)
+969,87G7WX7X+,Food & Drink Shop
+970,87G7WXCX+,Home (private)
+971,87G7WXJQ+,Home (private)
+972,87G7WXP6+,Government Building
+973,87G7WXP7+,Park
+974,87G7WXQJ+,Middle School
+975,87G7WXRH+,High School
+976,87G7WXRJ+,General Travel
+977,87G7WXRM+,General Travel
+978,87G7WXRQ+,Home (private)
+979,87G7WXRX+,Home (private)
+980,87G7WXVM+,General Travel
+981,87G7WXVP+,General Travel
+982,87G7WXWM+,General Travel
+983,87G7WXWP+,General Travel
+984,87G7WXWQ+,General Travel
+985,87G7XV5V+,General Entertainment
+986,87G7XW25+,College Academic Building
+987,87G7XW26+,College Academic Building
+988,87G7XW26+,Community College
+989,87G7XW26+,Student Center
+990,87G7XW2R+,Playground
+991,87G7XW4J+,Food & Drink Shop
+992,87G7XW4J+,Mall
+993,87G7XW4J+,Toy / Game Store
+994,87G7XW4P+,Medical Center
+995,87G7XW5M+,Seafood Restaurant
+996,87G7XW5R+,High School
+997,87G7XW64+,Arcade
+998,87G7XW65+,Music Venue
+999,87G7XW6J+,Building
+1000,87G7XW6J+,Hotel
+1001,87G7XW6M+,Hotel
+1002,87G7XW6Q+,Bank
+1003,87G7XW6Q+,General Entertainment
+1004,87G7XW75+,Deli / Bodega
+1005,87G7XW7C+,Pet Store
+1006,87G7XW7H+,General College & University
+1007,87G7XW7J+,Office
+1008,87G7XW7M+,Bus Station
+1009,87G7XW7Q+,Hotel
+1010,87G7XW8F+,American Restaurant
+1011,87G7XW8F+,Electronics Store
+1012,87G7XW8F+,Food & Drink Shop
+1013,87G7XW8J+,Office
+1014,87G7XW8J+,School
+1015,87G7XW8P+,American Restaurant
+1016,87G7XW8P+,Bar
+1017,87G7XW8P+,Building
+1018,87G7XW8P+,Cuban Restaurant
+1019,87G7XW8P+,High School
+1020,87G7XW8P+,Hotel
+1021,87G7XW8P+,Music Venue
+1022,87G7XW8P+,Office
+1023,87G7XW8P+,Other Great Outdoors
+1024,87G7XW8P+,Other Nightlife
+1025,87G7XW8P+,Park
+1026,87G7XW8P+,Pool
+1027,87G7XW8P+,Restaurant
+1028,87G7XW8P+,Road
+1029,87G7XW9G+,Convenience Store
+1030,87G7XW9G+,Drugstore / Pharmacy
+1031,87G7XW9G+,Pizza Place
+1032,87G7XW9P+,Bar
+1033,87G7XW9R+,Home (private)
+1034,87G7XWFH+,Bar
+1035,87G8H2F9+,Beach
+1036,87G8H2FC+,Park
+1037,87G8H2G2+,Bus Station
+1038,87G8H2G9+,American Restaurant
+1039,87G8H2G9+,Bank
+1040,87G8H2G9+,Bus Station
+1041,87G8H2G9+,Fast Food Restaurant
+1042,87G8H2G9+,Hot Dog Joint
+1043,87G8H2G9+,Neighborhood
+1044,87G8H2G9+,Subway
+1045,87G8H2G9+,Train Station
+1046,87G8H2GF+,Subway
+1047,87G8H2HQ+,Subway
+1048,87G8H2JG+,Subway
+1049,87G8H2M7+,Food & Drink Shop
+1050,87G8H2MX+,Road
+1051,87G8H2P6+,Deli / Bodega
+1052,87G8H2PW+,Subway
+1053,87G8H2PX+,Gym / Fitness Center
+1054,87G8H2PX+,Scenic Lookout
+1055,87G8H2QW+,Bagel Shop
+1056,87G8H2QX+,Gym / Fitness Center
+1057,87G8H2RC+,Park
+1058,87G8H2RG+,Train Station
+1059,87G8H2V2+,Electronics Store
+1060,87G8H2V9+,Pizza Place
+1061,87G8H2W7+,Pet Store
+1062,87G8H2WF+,Restaurant
+1063,87G8H2WG+,Subway
+1064,87G8H2WV+,Subway
+1065,87G8H2WV+,Train Station
+1066,87G8H2WX+,Neighborhood
+1067,87G8H2X2+,Office
+1068,87G8H2XG+,Church
+1069,87G8H2XV+,Bank
+1070,87G8H2XV+,Subway
+1071,87G8H3H7+,Community College
+1072,87G8H3M2+,Bar
+1073,87G8H3M6+,American Restaurant
+1074,87G8H3M6+,Burger Joint
+1075,87G8H3M8+,Bar
+1076,87G8H3M9+,Residential Building (Apartment / Condo)
+1077,87G8H3PC+,Movie Theater
+1078,87G8H3R3+,Neighborhood
+1079,87G8H3V9+,Home (private)
+1080,87G8H3X6+,Residential Building (Apartment / Condo)
+1081,87G8H3XH+,Park
+1082,87G8H48M+,Beach
+1083,87G8H4R2+,Athletic & Sport
+1084,87G8H5H7+,Deli / Bodega
+1085,87G8H5HG+,Home (private)
+1086,87G8H5MF+,Train Station
+1087,87G8H5MH+,Bus Station
+1088,87G8H5MH+,Church
+1089,87G8H6R2+,Food & Drink Shop
+1090,87G8H6V6+,Neighborhood
+1091,87G8J224+,Bus Station
+1092,87G8J224+,Subway
+1093,87G8J22H+,School
+1094,87G8J236+,Home (private)
+1095,87G8J23H+,School
+1096,87G8J23H+,Subway
+1097,87G8J247+,Diner
+1098,87G8J247+,Laundry Service
+1099,87G8J248+,Drugstore / Pharmacy
+1100,87G8J249+,Subway
+1101,87G8J25G+,Subway
+1102,87G8J25Q+,Medical Center
+1103,87G8J25R+,Gym / Fitness Center
+1104,87G8J25R+,Subway
+1105,87G8J266+,Home (private)
+1106,87G8J269+,Subway
+1107,87G8J26F+,Home (private)
+1108,87G8J273+,Bar
+1109,87G8J28G+,Food & Drink Shop
+1110,87G8J292+,Subway
+1111,87G8J295+,Coffee Shop
+1112,87G8J296+,Coffee Shop
+1113,87G8J29M+,Home (private)
+1114,87G8J29Q+,Neighborhood
+1115,87G8J29R+,Neighborhood
+1116,87G8J29R+,Subway
+1117,87G8J2C5+,Subway
+1118,87G8J2CF+,Subway
+1119,87G8J2CF+,Train Station
+1120,87G8J2CQ+,Neighborhood
+1121,87G8J2FM+,Soup Place
+1122,87G8J2G3+,Subway
+1123,87G8J2G3+,Train Station
+1124,87G8J2GF+,Food & Drink Shop
+1125,87G8J2GM+,Spiritual Center
+1126,87G8J2HM+,Home (private)
+1127,87G8J2HQ+,Subway
+1128,87G8J2J6+,Home (private)
+1129,87G8J2JF+,Subway
+1130,87G8J2JQ+,Moving Target
+1131,87G8J2JX+,College Academic Building
+1132,87G8J2JX+,Convention Center
+1133,87G8J2JX+,University
+1134,87G8J2M3+,Synagogue
+1135,87G8J2M4+,Synagogue
+1136,87G8J2M6+,Synagogue
+1137,87G8J2P4+,Subway
+1138,87G8J2P5+,Bank
+1139,87G8J2P5+,Miscellaneous Shop
+1140,87G8J2P6+,Synagogue
+1141,87G8J2PC+,Subway
+1142,87G8J2PM+,Residential Building (Apartment / Condo)
+1143,87G8J2PP+,Plaza
+1144,87G8J2PP+,Subway
+1145,87G8J2PW+,Home (private)
+1146,87G8J2Q2+,Donut Shop
+1147,87G8J2Q2+,Medical Center
+1148,87G8J2Q3+,Donut Shop
+1149,87G8J2QC+,Bar
+1150,87G8J2QC+,Convention Center
+1151,87G8J2QF+,Cosmetics Shop
+1152,87G8J2QM+,Home (private)
+1153,87G8J2R3+,Synagogue
+1154,87G8J2R4+,Train Station
+1155,87G8J2R6+,Home (private)
+1156,87G8J2R7+,Food & Drink Shop
+1157,87G8J2RC+,Bar
+1158,87G8J2RF+,Home (private)
+1159,87G8J2RP+,Coffee Shop
+1160,87G8J2RP+,Subway
+1161,87G8J2V8+,Event Space
+1162,87G8J2VC+,Bar
+1163,87G8J2W4+,Subway
+1164,87G8J2W4+,Train Station
+1165,87G8J2WC+,Subway
+1166,87G8J2WV+,Food & Drink Shop
+1167,87G8J2XC+,Café
+1168,87G8J2XM+,Residential Building (Apartment / Condo)
+1169,87G8J35H+,Clothing Store
+1170,87G8J35H+,Sandwich Place
+1171,87G8J36H+,Mall
+1172,87G8J3G5+,Home (private)
+1173,87G8J3HJ+,Restaurant
+1174,87G8J3J2+,Coffee Shop
+1175,87G8J3J2+,College Academic Building
+1176,87G8J3J3+,Bus Station
+1177,87G8J3J3+,Department Store
+1178,87G8J3J3+,Plaza
+1179,87G8J3JJ+,Bus Station
+1180,87G8J3JJ+,Home (private)
+1181,87G8J3MH+,Other Great Outdoors
+1182,87G8J3R6+,Drugstore / Pharmacy
+1183,87G8J3RR+,Other Great Outdoors
+1184,87G8J3RV+,Bus Station
+1185,87G8J3RV+,Government Building
+1186,87G8J3VW+,Other Great Outdoors
+1187,87G8J3VX+,Neighborhood
+1188,87G8J3WP+,Gym / Fitness Center
+1189,87G8J3WW+,Subway
+1190,87G8J3WX+,Bus Station
+1191,87G8J4R4+,Neighborhood
+1192,87G8J4V7+,Food & Drink Shop
+1193,87G8J4X8+,Housing Development
+1194,87G8J55M+,Subway
+1195,87G8J6R6+,Airport
+1196,87G8J6R7+,Airport
+1197,87G8J6V8+,Airport
+1198,87G8J6V9+,Airport
+1199,87G8J6W8+,Airport
+1200,87G8J6WF+,Airport
+1201,87G8J6WF+,Taxi
+1202,87G8J6X2+,Office
+1203,87G8J6X6+,Airport
+1204,87G8J6X8+,Airport
+1205,87G8M22G+,Park
+1206,87G8M22M+,Residential Building (Apartment / Condo)
+1207,87G8M22P+,Residential Building (Apartment / Condo)
+1208,87G8M22P+,Subway
+1209,87G8M22R+,Donut Shop
+1210,87G8M22R+,Neighborhood
+1211,87G8M23G+,Building
+1212,87G8M23Q+,Park
+1213,87G8M24J+,Park
+1214,87G8M24Q+,Park
+1215,87G8M24Q+,Subway
+1216,87G8M25J+,General Entertainment
+1217,87G8M262+,Subway
+1218,87G8M26J+,Other Great Outdoors
+1219,87G8M26Q+,Subway
+1220,87G8M278+,Gym / Fitness Center
+1221,87G8M27F+,Performing Arts Venue
+1222,87G8M27H+,Park
+1223,87G8M285+,Gym / Fitness Center
+1224,87G8M286+,Bar
+1225,87G8M289+,Neighborhood
+1226,87G8M29H+,Park
+1227,87G8M29M+,Home (private)
+1228,87G8M29P+,Garden
+1229,87G8M29R+,Subway
+1230,87G8M2C6+,Subway
+1231,87G8M2C7+,Neighborhood
+1232,87G8M2CC+,Cajun / Creole Restaurant
+1233,87G8M2CF+,Coffee Shop
+1234,87G8M2CH+,Food & Drink Shop
+1235,87G8M2CJ+,Gym / Fitness Center
+1236,87G8M2CP+,Art Museum
+1237,87G8M2CR+,Beer Garden
+1238,87G8M2CR+,Café
+1239,87G8M2CR+,Subway
+1240,87G8M2F3+,Train Station
+1241,87G8M2F5+,Design Studio
+1242,87G8M2F5+,Music Venue
+1243,87G8M2F5+,Subway
+1244,87G8M2F5+,Train Station
+1245,87G8M2FM+,Bar
+1246,87G8M2FM+,Ice Cream Shop
+1247,87G8M2FV+,Mexican Restaurant
+1248,87G8M2G8+,Beer Garden
+1249,87G8M2G9+,Bar
+1250,87G8M2G9+,Food & Drink Shop
+1251,87G8M2GG+,Deli / Bodega
+1252,87G8M2GH+,Gym / Fitness Center
+1253,87G8M2GH+,Residential Building (Apartment / Condo)
+1254,87G8M2GP+,Bar
+1255,87G8M2GP+,Salon / Barbershop
+1256,87G8M2GR+,Residential Building (Apartment / Condo)
+1257,87G8M2H8+,Gym / Fitness Center
+1258,87G8M2HC+,Coffee Shop
+1259,87G8M2HG+,American Restaurant
+1260,87G8M2HJ+,Australian Restaurant
+1261,87G8M2HJ+,Bar
+1262,87G8M2HM+,Home (private)
+1263,87G8M2J3+,Train Station
+1264,87G8M2JC+,Bar
+1265,87G8M2JF+,American Restaurant
+1266,87G8M2JF+,Hot Dog Joint
+1267,87G8M2JF+,Vegetarian / Vegan Restaurant
+1268,87G8M2JG+,Bagel Shop
+1269,87G8M2JM+,Beer Garden
+1270,87G8M2M2+,Ice Cream Shop
+1271,87G8M2MC+,Bar
+1272,87G8M2MC+,Coffee Shop
+1273,87G8M2MC+,Subway
+1274,87G8M2MC+,Train Station
+1275,87G8M2MF+,Department Store
+1276,87G8M2MF+,Food & Drink Shop
+1277,87G8M2MF+,Music Store
+1278,87G8M2MF+,Stadium
+1279,87G8M2P4+,Café
+1280,87G8M2P5+,Beer Garden
+1281,87G8M2P5+,Coffee Shop
+1282,87G8M2P5+,Donut Shop
+1283,87G8M2P5+,Subway
+1284,87G8M2P7+,American Restaurant
+1285,87G8M2P9+,Church
+1286,87G8M2PC+,Flea Market
+1287,87G8M2PC+,Movie Theater
+1288,87G8M2PC+,Office
+1289,87G8M2PC+,Theater
+1290,87G8M2PF+,Café
+1291,87G8M2PF+,Subway
+1292,87G8M2PG+,Cuban Restaurant
+1293,87G8M2PJ+,Flea Market
+1294,87G8M2PV+,Bar
+1295,87G8M2Q4+,Food & Drink Shop
+1296,87G8M2Q5+,Food & Drink Shop
+1297,87G8M2Q7+,Residential Building (Apartment / Condo)
+1298,87G8M2Q9+,Office
+1299,87G8M2Q9+,Subway
+1300,87G8M2QC+,Gym / Fitness Center
+1301,87G8M2QM+,Home (private)
+1302,87G8M2QX+,Subway
+1303,87G8M2R4+,Food & Drink Shop
+1304,87G8M2R5+,Bagel Shop
+1305,87G8M2R5+,Coffee Shop
+1306,87G8M2R5+,Movie Theater
+1307,87G8M2R6+,Burger Joint
+1308,87G8M2R6+,Government Building
+1309,87G8M2R6+,Neighborhood
+1310,87G8M2R7+,Church
+1311,87G8M2R7+,Neighborhood
+1312,87G8M2R7+,Subway
+1313,87G8M2R8+,Flea Market
+1314,87G8M2R8+,Gym / Fitness Center
+1315,87G8M2R9+,Office
+1316,87G8M2RG+,Park
+1317,87G8M2RM+,Café
+1318,87G8M2RX+,Deli / Bodega
+1319,87G8M2V2+,Theater
+1320,87G8M2V4+,Coffee Shop
+1321,87G8M2V4+,Neighborhood
+1322,87G8M2V5+,Bank
+1323,87G8M2V5+,College Academic Building
+1324,87G8M2V5+,Food & Drink Shop
+1325,87G8M2V5+,Government Building
+1326,87G8M2V5+,Gym / Fitness Center
+1327,87G8M2V5+,Mexican Restaurant
+1328,87G8M2V5+,University
+1329,87G8M2V6+,Subway
+1330,87G8M2V7+,Bakery
+1331,87G8M2V7+,Coffee Shop
+1332,87G8M2V7+,College Academic Building
+1333,87G8M2V7+,Government Building
+1334,87G8M2V7+,Office
+1335,87G8M2V7+,University
+1336,87G8M2VX+,Drugstore / Pharmacy
+1337,87G8M2W3+,Thai Restaurant
+1338,87G8M2W6+,University
+1339,87G8M2W7+,University
+1340,87G8M2WW+,Home (private)
+1341,87G8M2X3+,Park
+1342,87G8M2X3+,Plaza
+1343,87G8M2X4+,Deli / Bodega
+1344,87G8M2X5+,Diner
+1345,87G8M2X5+,Subway
+1346,87G8M2X6+,College Academic Building
+1347,87G8M2X6+,Government Building
+1348,87G8M2X7+,College Academic Building
+1349,87G8M322+,City
+1350,87G8M322+,Neighborhood
+1351,87G8M33X+,Building
+1352,87G8M34R+,Park
+1353,87G8M34R+,Residential Building (Apartment / Condo)
+1354,87G8M34R+,Wings Joint
+1355,87G8M36M+,Neighborhood
+1356,87G8M36M+,Subway
+1357,87G8M36V+,Home (private)
+1358,87G8M373+,Bar
+1359,87G8M373+,Synagogue
+1360,87G8M374+,Burger Joint
+1361,87G8M374+,Synagogue
+1362,87G8M379+,Home (private)
+1363,87G8M37G+,Train Station
+1364,87G8M37P+,Other Great Outdoors
+1365,87G8M37Q+,Neighborhood
+1366,87G8M37R+,Neighborhood
+1367,87G8M37R+,Subway
+1368,87G8M37R+,Train Station
+1369,87G8M385+,Home (private)
+1370,87G8M38V+,Neighborhood
+1371,87G8M393+,Road
+1372,87G8M394+,Bus Station
+1373,87G8M394+,General College & University
+1374,87G8M394+,Neighborhood
+1375,87G8M394+,Other Great Outdoors
+1376,87G8M394+,Road
+1377,87G8M398+,Road
+1378,87G8M399+,Road
+1379,87G8M399+,Subway
+1380,87G8M399+,Train Station
+1381,87G8M39X+,Subway
+1382,87G8M3C3+,General College & University
+1383,87G8M3C4+,Food & Drink Shop
+1384,87G8M3C4+,General College & University
+1385,87G8M3CV+,Home (private)
+1386,87G8M3F9+,Home (private)
+1387,87G8M3G5+,Residential Building (Apartment / Condo)
+1388,87G8M3GG+,Building
+1389,87G8M3GG+,Residential Building (Apartment / Condo)
+1390,87G8M3GW+,General Travel
+1391,87G8M3GW+,Train Station
+1392,87G8M3H4+,Food & Drink Shop
+1393,87G8M3H9+,Subway
+1394,87G8M3HH+,Moving Target
+1395,87G8M3HW+,Subway
+1396,87G8M3J2+,Subway
+1397,87G8M3M4+,Deli / Bodega
+1398,87G8M3M5+,Home (private)
+1399,87G8M3M7+,Neighborhood
+1400,87G8M3M9+,Neighborhood
+1401,87G8M3P4+,Deli / Bodega
+1402,87G8M3P4+,Residential Building (Apartment / Condo)
+1403,87G8M3Q9+,Chinese Restaurant
+1404,87G8M3Q9+,Convenience Store
+1405,87G8M3Q9+,Deli / Bodega
+1406,87G8M3Q9+,General Travel
+1407,87G8M3QC+,General Travel
+1408,87G8M3R8+,Deli / Bodega
+1409,87G8M3R8+,Laundry Service
+1410,87G8M3RJ+,Home (private)
+1411,87G8M3V9+,Home (private)
+1412,87G8M3VC+,School
+1413,87G8M3VC+,Subway
+1414,87G8M3VJ+,Neighborhood
+1415,87G8M3W7+,Coffee Shop
+1416,87G8M3W7+,Subway
+1417,87G8M3W8+,Food & Drink Shop
+1418,87G8M3X9+,Coffee Shop
+1419,87G8M3XF+,Subway
+1420,87G8M3XQ+,Bus Station
+1421,87G8M3XQ+,Office
+1422,87G8M3XQ+,Subway
+1423,87G8M42H+,Department Store
+1424,87G8M42J+,Department Store
+1425,87G8M484+,Neighborhood
+1426,87G8M489+,Neighborhood
+1427,87G8M49Q+,Movie Theater
+1428,87G8M4CF+,Restaurant
+1429,87G8M4CG+,Restaurant
+1430,87G8M4CH+,Chinese Restaurant
+1431,87G8M4F9+,Subway
+1432,87G8M4FG+,Chinese Restaurant
+1433,87G8M4FG+,Food & Drink Shop
+1434,87G8M4FH+,Bar
+1435,87G8M4FH+,Bus Station
+1436,87G8M4FH+,Caribbean Restaurant
+1437,87G8M4FH+,Chinese Restaurant
+1438,87G8M4FH+,Deli / Bodega
+1439,87G8M4FH+,Food & Drink Shop
+1440,87G8M4FH+,Garden
+1441,87G8M4FH+,Gas Station / Garage
+1442,87G8M4FH+,Government Building
+1443,87G8M4FH+,Home (private)
+1444,87G8M4FH+,Housing Development
+1445,87G8M4FH+,Latin American Restaurant
+1446,87G8M4FH+,Laundry Service
+1447,87G8M4FH+,Library
+1448,87G8M4FH+,Pizza Place
+1449,87G8M4FH+,Salon / Barbershop
+1450,87G8M4FJ+,Bus Station
+1451,87G8M4FJ+,Pizza Place
+1452,87G8M4FJ+,Salon / Barbershop
+1453,87G8M4G2+,Subway
+1454,87G8M4G2+,Train Station
+1455,87G8M4GG+,Chinese Restaurant
+1456,87G8M4GH+,Bus Station
+1457,87G8M4J9+,Subway
+1458,87G8M4MG+,Subway
+1459,87G8M4P8+,Home (private)
+1460,87G8M4Q5+,Road
+1461,87G8M4VR+,Train Station
+1462,87G8M565+,Coffee Shop
+1463,87G8M56C+,Airport
+1464,87G8M59J+,Neighborhood
+1465,87G8M5CJ+,Neighborhood
+1466,87G8M5CV+,Bus Station
+1467,87G8M5CV+,Campground
+1468,87G8M5CV+,General Entertainment
+1469,87G8M5CV+,Taxi
+1470,87G8M5F8+,Casino
+1471,87G8M5FJ+,Road
+1472,87G8M5GJ+,Road
+1473,87G8M5GW+,Bar
+1474,87G8M5J4+,Subway
+1475,87G8M5M3+,Medical Center
+1476,87G8M5VQ+,Road
+1477,87G8M5WQ+,Home (private)
+1478,87G8M5X7+,Home (private)
+1479,87G8M5XQ+,Subway
+1480,87G8M5XQ+,Train Station
+1481,87G8M5XR+,Airport
+1482,87G8M5XR+,Convenience Store
+1483,87G8M5XR+,Train Station
+1484,87G8M62J+,Government Building
+1485,87G8M668+,Building
+1486,87G8M669+,Building
+1487,87G8M682+,Hotel
+1488,87G8M688+,Hotel
+1489,87G8M6FH+,Office
+1490,87G8M6GH+,Office
+1491,87G8M6HV+,Food & Drink Shop
+1492,87G8M6R6+,Church
+1493,87G8M6RM+,Train Station
+1494,87G8M6WG+,Park
+1495,87G8M745+,Home (private)
+1496,87G8M757+,Bus Station
+1497,87G8M76F+,Department Store
+1498,87G8M76H+,Department Store
+1499,87G8M77H+,Mall
+1500,87G8M7F7+,Food & Drink Shop
+1501,87G8M7F7+,Middle School
+1502,87G8M7F7+,School
+1503,87G8M7F8+,Middle School
+1504,87G8M7F9+,Home (private)
+1505,87G8M7G5+,Deli / Bodega
+1506,87G8M7G7+,Middle School
+1507,87G8M7GG+,Bar
+1508,87G8M7H4+,Food & Drink Shop
+1509,87G8M7R8+,Other Great Outdoors
+1510,87G8M7V6+,Neighborhood
+1511,87G8M7WJ+,High School
+1512,87G8M7XC+,Moving Target
+1513,87G8P223+,Park
+1514,87G8P224+,Pizza Place
+1515,87G8P225+,Coffee Shop
+1516,87G8P226+,College Academic Building
+1517,87G8P226+,Neighborhood
+1518,87G8P227+,Bar
+1519,87G8P227+,College Academic Building
+1520,87G8P233+,Ferry
+1521,87G8P233+,Park
+1522,87G8P234+,Ice Cream Shop
+1523,87G8P234+,Pizza Place
+1524,87G8P243+,Bridge
+1525,87G8P245+,Bridge
+1526,87G8P245+,Subway
+1527,87G8P245+,Train Station
+1528,87G8P24W+,Bar
+1529,87G8P24W+,Other Great Outdoors
+1530,87G8P24W+,Subway
+1531,87G8P255+,River
+1532,87G8P255+,Subway
+1533,87G8P256+,River
+1534,87G8P25R+,Bus Station
+1535,87G8P25R+,Subway
+1536,87G8P264+,Government Building
+1537,87G8P266+,River
+1538,87G8P26J+,Subway
+1539,87G8P26Q+,Bus Station
+1540,87G8P26Q+,Fried Chicken Joint
+1541,87G8P26Q+,Steakhouse
+1542,87G8P26V+,Road
+1543,87G8P26X+,Bar
+1544,87G8P272+,Asian Restaurant
+1545,87G8P272+,Bar
+1546,87G8P272+,Chinese Restaurant
+1547,87G8P273+,Bakery
+1548,87G8P276+,Bar
+1549,87G8P27H+,Bridge
+1550,87G8P27J+,Subway
+1551,87G8P27M+,Bar
+1552,87G8P27M+,Music Venue
+1553,87G8P27Q+,Bar
+1554,87G8P27R+,American Restaurant
+1555,87G8P27R+,Bar
+1556,87G8P27R+,Neighborhood
+1557,87G8P27V+,BBQ Joint
+1558,87G8P27V+,Bar
+1559,87G8P27V+,Beer Garden
+1560,87G8P27V+,Music Venue
+1561,87G8P27V+,Office
+1562,87G8P27V+,Restaurant
+1563,87G8P27V+,Tea Room
+1564,87G8P27W+,Neighborhood
+1565,87G8P27X+,American Restaurant
+1566,87G8P27X+,Diner
+1567,87G8P27X+,Subway
+1568,87G8P282+,Café
+1569,87G8P282+,Chinese Restaurant
+1570,87G8P283+,Chinese Restaurant
+1571,87G8P283+,Dim Sum Restaurant
+1572,87G8P286+,Bar
+1573,87G8P286+,Donut Shop
+1574,87G8P287+,Neighborhood
+1575,87G8P28Q+,Bar
+1576,87G8P28Q+,Beer Garden
+1577,87G8P28Q+,Gym / Fitness Center
+1578,87G8P28Q+,Movie Theater
+1579,87G8P28V+,Bar
+1580,87G8P28V+,Coffee Shop
+1581,87G8P28V+,Hot Dog Joint
+1582,87G8P28X+,Bar
+1583,87G8P292+,Bar
+1584,87G8P292+,Coffee Shop
+1585,87G8P292+,Hotel
+1586,87G8P292+,Neighborhood
+1587,87G8P293+,Bar
+1588,87G8P293+,Food & Drink Shop
+1589,87G8P293+,Malaysian Restaurant
+1590,87G8P294+,Bar
+1591,87G8P295+,Asian Restaurant
+1592,87G8P295+,Bar
+1593,87G8P295+,Café
+1594,87G8P295+,Coffee Shop
+1595,87G8P295+,Music Venue
+1596,87G8P296+,Bar
+1597,87G8P296+,Fast Food Restaurant
+1598,87G8P296+,Gym / Fitness Center
+1599,87G8P296+,Road
+1600,87G8P296+,Subway
+1601,87G8P297+,American Restaurant
+1602,87G8P297+,Bar
+1603,87G8P297+,Music Venue
+1604,87G8P298+,Music Venue
+1605,87G8P298+,Neighborhood
+1606,87G8P29F+,Home (private)
+1607,87G8P29Q+,Flea Market
+1608,87G8P29Q+,Music Venue
+1609,87G8P29R+,Bagel Shop
+1610,87G8P29R+,Bar
+1611,87G8P29R+,Coffee Shop
+1612,87G8P29R+,Italian Restaurant
+1613,87G8P29R+,Music Venue
+1614,87G8P29R+,Thai Restaurant
+1615,87G8P29V+,Bar
+1616,87G8P29V+,Gym / Fitness Center
+1617,87G8P29V+,Pizza Place
+1618,87G8P29V+,Thrift / Vintage Store
+1619,87G8P29W+,Gym / Fitness Center
+1620,87G8P29X+,Gym / Fitness Center
+1621,87G8P29X+,Residential Building (Apartment / Condo)
+1622,87G8P29X+,Stadium
+1623,87G8P2C2+,Building
+1624,87G8P2C2+,Clothing Store
+1625,87G8P2C2+,Coffee Shop
+1626,87G8P2C2+,Department Store
+1627,87G8P2C2+,Gym / Fitness Center
+1628,87G8P2C2+,Swiss Restaurant
+1629,87G8P2C2+,Taco Place
+1630,87G8P2C3+,Bar
+1631,87G8P2C3+,Dessert Shop
+1632,87G8P2C3+,Drugstore / Pharmacy
+1633,87G8P2C3+,Fair
+1634,87G8P2C3+,Mexican Restaurant
+1635,87G8P2C3+,Pizza Place
+1636,87G8P2C4+,Art Museum
+1637,87G8P2C4+,Bar
+1638,87G8P2C4+,Beer Garden
+1639,87G8P2C4+,Music Venue
+1640,87G8P2C5+,American Restaurant
+1641,87G8P2C6+,Bar
+1642,87G8P2C6+,Gym / Fitness Center
+1643,87G8P2C6+,Home (private)
+1644,87G8P2C6+,Hotel
+1645,87G8P2C6+,Italian Restaurant
+1646,87G8P2C6+,Mexican Restaurant
+1647,87G8P2C6+,Music Venue
+1648,87G8P2C7+,Bar
+1649,87G8P2C7+,Deli / Bodega
+1650,87G8P2C7+,Mexican Restaurant
+1651,87G8P2C7+,Music Venue
+1652,87G8P2C8+,Bar
+1653,87G8P2C9+,Deli / Bodega
+1654,87G8P2C9+,Laundry Service
+1655,87G8P2CC+,Art Gallery
+1656,87G8P2CP+,Flea Market
+1657,87G8P2CR+,Bar
+1658,87G8P2CR+,Bowling Alley
+1659,87G8P2CR+,Brewery
+1660,87G8P2CR+,Hotel
+1661,87G8P2CV+,Bar
+1662,87G8P2CX+,Park
+1663,87G8P2F2+,Clothing Store
+1664,87G8P2F2+,Coffee Shop
+1665,87G8P2F2+,Convention Center
+1666,87G8P2F2+,Cupcake Shop
+1667,87G8P2F2+,Deli / Bodega
+1668,87G8P2F2+,Food & Drink Shop
+1669,87G8P2F2+,French Restaurant
+1670,87G8P2F2+,Gym / Fitness Center
+1671,87G8P2F2+,Neighborhood
+1672,87G8P2F2+,Office
+1673,87G8P2F2+,Residential Building (Apartment / Condo)
+1674,87G8P2F2+,Seafood Restaurant
+1675,87G8P2F2+,Spa / Massage
+1676,87G8P2F3+,American Restaurant
+1677,87G8P2F3+,Bar
+1678,87G8P2F3+,Bookstore
+1679,87G8P2F3+,Burger Joint
+1680,87G8P2F3+,Clothing Store
+1681,87G8P2F3+,Coffee Shop
+1682,87G8P2F3+,Drugstore / Pharmacy
+1683,87G8P2F3+,Gym / Fitness Center
+1684,87G8P2F3+,Italian Restaurant
+1685,87G8P2F3+,Library
+1686,87G8P2F3+,Office
+1687,87G8P2F3+,Sporting Goods Shop
+1688,87G8P2F4+,Bar
+1689,87G8P2F4+,Cuban Restaurant
+1690,87G8P2F4+,Mexican Restaurant
+1691,87G8P2F4+,Sandwich Place
+1692,87G8P2F5+,Bar
+1693,87G8P2F5+,Food & Drink Shop
+1694,87G8P2F5+,High School
+1695,87G8P2F6+,Bar
+1696,87G8P2F6+,Movie Theater
+1697,87G8P2F7+,Bar
+1698,87G8P2F7+,Comedy Club
+1699,87G8P2F8+,Bar
+1700,87G8P2FV+,Bowling Alley
+1701,87G8P2FW+,Beer Garden
+1702,87G8P2FX+,American Restaurant
+1703,87G8P2FX+,Bar
+1704,87G8P2FX+,Mexican Restaurant
+1705,87G8P2FX+,Pizza Place
+1706,87G8P2G2+,Bar
+1707,87G8P2G2+,Coffee Shop
+1708,87G8P2G2+,Electronics Store
+1709,87G8P2G2+,Mexican Restaurant
+1710,87G8P2G3+,Building
+1711,87G8P2G3+,Coffee Shop
+1712,87G8P2G3+,Drugstore / Pharmacy
+1713,87G8P2G3+,Furniture / Home Store
+1714,87G8P2G3+,Gym / Fitness Center
+1715,87G8P2G3+,Mexican Restaurant
+1716,87G8P2G3+,Movie Theater
+1717,87G8P2G3+,Office
+1718,87G8P2G3+,Pizza Place
+1719,87G8P2G3+,Subway
+1720,87G8P2G4+,American Restaurant
+1721,87G8P2G4+,Bar
+1722,87G8P2G4+,Breakfast Spot
+1723,87G8P2G4+,Cajun / Creole Restaurant
+1724,87G8P2G4+,Coffee Shop
+1725,87G8P2G4+,Mexican Restaurant
+1726,87G8P2G4+,Scandinavian Restaurant
+1727,87G8P2G5+,American Restaurant
+1728,87G8P2G5+,Bar
+1729,87G8P2G5+,Coffee Shop
+1730,87G8P2G5+,Gastropub
+1731,87G8P2G5+,Hotel
+1732,87G8P2G5+,Music Venue
+1733,87G8P2G6+,Bar
+1734,87G8P2G6+,Coffee Shop
+1735,87G8P2G6+,Indian Restaurant
+1736,87G8P2G6+,Music Venue
+1737,87G8P2G7+,Coffee Shop
+1738,87G8P2G7+,Donut Shop
+1739,87G8P2G7+,Filipino Restaurant
+1740,87G8P2G7+,Neighborhood
+1741,87G8P2G8+,Bar
+1742,87G8P2G8+,Breakfast Spot
+1743,87G8P2G8+,Café
+1744,87G8P2G8+,Dessert Shop
+1745,87G8P2G8+,Hot Dog Joint
+1746,87G8P2G8+,Ice Cream Shop
+1747,87G8P2G9+,Bar
+1748,87G8P2G9+,Coffee Shop
+1749,87G8P2G9+,Park
+1750,87G8P2G9+,Performing Arts Venue
+1751,87G8P2GC+,Bar
+1752,87G8P2GW+,Gym / Fitness Center
+1753,87G8P2GX+,Pizza Place
+1754,87G8P2H2+,Bar
+1755,87G8P2H2+,Coffee Shop
+1756,87G8P2H2+,Music Venue
+1757,87G8P2H2+,Performing Arts Venue
+1758,87G8P2H2+,Taxi
+1759,87G8P2H3+,Coffee Shop
+1760,87G8P2H3+,College Academic Building
+1761,87G8P2H3+,University
+1762,87G8P2H4+,Coffee Shop
+1763,87G8P2H4+,College Academic Building
+1764,87G8P2H4+,Food & Drink Shop
+1765,87G8P2H4+,General College & University
+1766,87G8P2H4+,Gym / Fitness Center
+1767,87G8P2H5+,BBQ Joint
+1768,87G8P2H5+,Gym / Fitness Center
+1769,87G8P2H5+,Hotel
+1770,87G8P2H5+,Japanese Restaurant
+1771,87G8P2H5+,Music Venue
+1772,87G8P2H5+,Plaza
+1773,87G8P2H6+,BBQ Joint
+1774,87G8P2H6+,Bar
+1775,87G8P2H6+,Chinese Restaurant
+1776,87G8P2H6+,Dessert Shop
+1777,87G8P2H6+,Falafel Restaurant
+1778,87G8P2H6+,Fast Food Restaurant
+1779,87G8P2H6+,Gym / Fitness Center
+1780,87G8P2H6+,Japanese Restaurant
+1781,87G8P2H6+,Korean Restaurant
+1782,87G8P2H6+,Neighborhood
+1783,87G8P2H6+,Pizza Place
+1784,87G8P2H6+,Plaza
+1785,87G8P2H6+,Ramen /  Noodle House
+1786,87G8P2H7+,Bar
+1787,87G8P2H7+,Breakfast Spot
+1788,87G8P2H7+,Chinese Restaurant
+1789,87G8P2H7+,Eastern European Restaurant
+1790,87G8P2H7+,Ice Cream Shop
+1791,87G8P2H7+,Laundry Service
+1792,87G8P2H8+,Bakery
+1793,87G8P2H8+,Coffee Shop
+1794,87G8P2H8+,Ramen /  Noodle House
+1795,87G8P2H8+,Tapas Restaurant
+1796,87G8P2H9+,American Restaurant
+1797,87G8P2H9+,Bar
+1798,87G8P2HC+,Bar
+1799,87G8P2J2+,Park
+1800,87G8P2J3+,Pizza Place
+1801,87G8P2J4+,Food & Drink Shop
+1802,87G8P2J4+,Thai Restaurant
+1803,87G8P2J5+,Clothing Store
+1804,87G8P2J5+,Coffee Shop
+1805,87G8P2J5+,Deli / Bodega
+1806,87G8P2J5+,Department Store
+1807,87G8P2J5+,Electronics Store
+1808,87G8P2J5+,Gym / Fitness Center
+1809,87G8P2J5+,Office
+1810,87G8P2J5+,Ramen /  Noodle House
+1811,87G8P2J6+,American Restaurant
+1812,87G8P2J6+,Bakery
+1813,87G8P2J6+,Bar
+1814,87G8P2J6+,Convenience Store
+1815,87G8P2J6+,Food & Drink Shop
+1816,87G8P2J6+,Home (private)
+1817,87G8P2J6+,Movie Theater
+1818,87G8P2J6+,Music Venue
+1819,87G8P2J6+,Tea Room
+1820,87G8P2J7+,Asian Restaurant
+1821,87G8P2J7+,Bar
+1822,87G8P2J7+,Dessert Shop
+1823,87G8P2J7+,Gym / Fitness Center
+1824,87G8P2J7+,Movie Theater
+1825,87G8P2J8+,Bar
+1826,87G8P2J8+,Beer Garden
+1827,87G8P2J8+,Hot Dog Joint
+1828,87G8P2J8+,Mac & Cheese Joint
+1829,87G8P2J8+,Pizza Place
+1830,87G8P2J9+,Bar
+1831,87G8P2J9+,Drugstore / Pharmacy
+1832,87G8P2J9+,Subway
+1833,87G8P2JC+,Other Great Outdoors
+1834,87G8P2JC+,Residential Building (Apartment / Condo)
+1835,87G8P2JG+,River
+1836,87G8P2JP+,Ferry
+1837,87G8P2JW+,Bus Station
+1838,87G8P2M2+,Deli / Bodega
+1839,87G8P2M2+,Fried Chicken Joint
+1840,87G8P2M2+,Italian Restaurant
+1841,87G8P2M4+,American Restaurant
+1842,87G8P2M4+,Bowling Alley
+1843,87G8P2M4+,Burger Joint
+1844,87G8P2M4+,Coffee Shop
+1845,87G8P2M4+,Mexican Restaurant
+1846,87G8P2M4+,Office
+1847,87G8P2M5+,Bar
+1848,87G8P2M5+,Bookstore
+1849,87G8P2M5+,Clothing Store
+1850,87G8P2M5+,Coffee Shop
+1851,87G8P2M5+,Dessert Shop
+1852,87G8P2M5+,Electronics Store
+1853,87G8P2M5+,Food & Drink Shop
+1854,87G8P2M5+,Gym / Fitness Center
+1855,87G8P2M5+,Hobby Shop
+1856,87G8P2M5+,Italian Restaurant
+1857,87G8P2M5+,Movie Theater
+1858,87G8P2M5+,Office
+1859,87G8P2M5+,Thai Restaurant
+1860,87G8P2M6+,American Restaurant
+1861,87G8P2M6+,Bar
+1862,87G8P2M6+,Burger Joint
+1863,87G8P2M6+,Food & Drink Shop
+1864,87G8P2M6+,Gym / Fitness Center
+1865,87G8P2M6+,Medical Center
+1866,87G8P2M6+,Mexican Restaurant
+1867,87G8P2M6+,Music Venue
+1868,87G8P2M7+,Bar
+1869,87G8P2M7+,Breakfast Spot
+1870,87G8P2M8+,Medical Center
+1871,87G8P2M9+,Medical Center
+1872,87G8P2MC+,French Restaurant
+1873,87G8P2MC+,Sushi Restaurant
+1874,87G8P2MF+,Gym / Fitness Center
+1875,87G8P2MG+,Gym / Fitness Center
+1876,87G8P2MP+,Other Great Outdoors
+1877,87G8P2P2+,Café
+1878,87G8P2P2+,Ice Cream Shop
+1879,87G8P2P3+,Bagel Shop
+1880,87G8P2P3+,Clothing Store
+1881,87G8P2P3+,Coffee Shop
+1882,87G8P2P3+,College Academic Building
+1883,87G8P2P3+,Gym / Fitness Center
+1884,87G8P2P3+,Office
+1885,87G8P2P3+,Subway
+1886,87G8P2P4+,Coffee Shop
+1887,87G8P2P4+,Food & Drink Shop
+1888,87G8P2P4+,Food Truck
+1889,87G8P2P4+,Library
+1890,87G8P2P4+,Office
+1891,87G8P2P5+,Bar
+1892,87G8P2P5+,Brewery
+1893,87G8P2P5+,Campground
+1894,87G8P2P5+,Clothing Store
+1895,87G8P2P5+,Coffee Shop
+1896,87G8P2P5+,Dessert Shop
+1897,87G8P2P5+,Diner
+1898,87G8P2P5+,Flea Market
+1899,87G8P2P5+,Food & Drink Shop
+1900,87G8P2P5+,Library
+1901,87G8P2P5+,Mexican Restaurant
+1902,87G8P2P5+,Park
+1903,87G8P2P5+,Pet Store
+1904,87G8P2P5+,Ramen /  Noodle House
+1905,87G8P2P5+,Salad Place
+1906,87G8P2P5+,Sandwich Place
+1907,87G8P2P5+,Seafood Restaurant
+1908,87G8P2P5+,Spiritual Center
+1909,87G8P2P5+,Subway
+1910,87G8P2P6+,BBQ Joint
+1911,87G8P2P6+,Bookstore
+1912,87G8P2P6+,Food Truck
+1913,87G8P2P6+,Hotel
+1914,87G8P2P6+,Office
+1915,87G8P2P7+,American Restaurant
+1916,87G8P2P7+,Café
+1917,87G8P2P8+,Bar
+1918,87G8P2PC+,Spa / Massage
+1919,87G8P2PH+,River
+1920,87G8P2PV+,Bar
+1921,87G8P2Q2+,Food & Drink Shop
+1922,87G8P2Q3+,Deli / Bodega
+1923,87G8P2Q3+,Diner
+1924,87G8P2Q3+,Subway
+1925,87G8P2Q4+,Bakery
+1926,87G8P2Q4+,Bar
+1927,87G8P2Q4+,General Entertainment
+1928,87G8P2Q5+,Bar
+1929,87G8P2Q5+,Bookstore
+1930,87G8P2Q5+,Clothing Store
+1931,87G8P2Q5+,Furniture / Home Store
+1932,87G8P2Q5+,Gym / Fitness Center
+1933,87G8P2Q5+,Italian Restaurant
+1934,87G8P2Q5+,Mexican Restaurant
+1935,87G8P2Q5+,Office
+1936,87G8P2Q5+,Sporting Goods Shop
+1937,87G8P2Q6+,American Restaurant
+1938,87G8P2Q6+,BBQ Joint
+1939,87G8P2Q6+,Bar
+1940,87G8P2Q6+,Café
+1941,87G8P2Q6+,Coffee Shop
+1942,87G8P2Q6+,Food & Drink Shop
+1943,87G8P2Q6+,French Restaurant
+1944,87G8P2Q6+,Gym / Fitness Center
+1945,87G8P2Q6+,Mediterranean Restaurant
+1946,87G8P2Q6+,Movie Theater
+1947,87G8P2Q6+,Office
+1948,87G8P2Q6+,Seafood Restaurant
+1949,87G8P2Q7+,General Entertainment
+1950,87G8P2Q7+,Gym / Fitness Center
+1951,87G8P2Q7+,Italian Restaurant
+1952,87G8P2Q7+,Music Venue
+1953,87G8P2Q7+,Office
+1954,87G8P2Q7+,Park
+1955,87G8P2Q7+,Salon / Barbershop
+1956,87G8P2Q8+,Bar
+1957,87G8P2Q8+,Coffee Shop
+1958,87G8P2Q9+,Bar
+1959,87G8P2QF+,Medical Center
+1960,87G8P2QW+,Bridge
+1961,87G8P2R2+,American Restaurant
+1962,87G8P2R2+,Bar
+1963,87G8P2R2+,Clothing Store
+1964,87G8P2R2+,Furniture / Home Store
+1965,87G8P2R2+,Gym / Fitness Center
+1966,87G8P2R3+,American Restaurant
+1967,87G8P2R3+,Gym / Fitness Center
+1968,87G8P2R4+,Bar
+1969,87G8P2R4+,Coffee Shop
+1970,87G8P2R4+,Deli / Bodega
+1971,87G8P2R4+,Fast Food Restaurant
+1972,87G8P2R4+,Food & Drink Shop
+1973,87G8P2R4+,Furniture / Home Store
+1974,87G8P2R4+,Gym / Fitness Center
+1975,87G8P2R4+,Italian Restaurant
+1976,87G8P2R4+,Neighborhood
+1977,87G8P2R4+,Pool Hall
+1978,87G8P2R5+,Café
+1979,87G8P2R5+,Coffee Shop
+1980,87G8P2R5+,Deli / Bodega
+1981,87G8P2R5+,Gym / Fitness Center
+1982,87G8P2R5+,Hardware Store
+1983,87G8P2R5+,Mobile Phone Shop
+1984,87G8P2R5+,Office
+1985,87G8P2R5+,Sandwich Place
+1986,87G8P2R5+,Spa / Massage
+1987,87G8P2R6+,BBQ Joint
+1988,87G8P2R6+,Bank
+1989,87G8P2R6+,Bar
+1990,87G8P2R6+,Beer Garden
+1991,87G8P2R6+,Burger Joint
+1992,87G8P2R6+,Coffee Shop
+1993,87G8P2R6+,Deli / Bodega
+1994,87G8P2R6+,Diner
+1995,87G8P2R6+,Drugstore / Pharmacy
+1996,87G8P2R6+,Food & Drink Shop
+1997,87G8P2R6+,French Restaurant
+1998,87G8P2R6+,Historic Site
+1999,87G8P2R6+,Home (private)
+2000,87G8P2R6+,Market
+2001,87G8P2R6+,Mobile Phone Shop
+2002,87G8P2R6+,Neighborhood
+2003,87G8P2R6+,Office
+2004,87G8P2R6+,Other Great Outdoors
+2005,87G8P2R6+,Park
+2006,87G8P2R6+,Sandwich Place
+2007,87G8P2R6+,Subway
+2008,87G8P2R6+,Tea Room
+2009,87G8P2R7+,Bar
+2010,87G8P2R7+,Coffee Shop
+2011,87G8P2R7+,Deli / Bodega
+2012,87G8P2R7+,Food Truck
+2013,87G8P2R7+,General Entertainment
+2014,87G8P2R7+,Gym / Fitness Center
+2015,87G8P2R7+,Mexican Restaurant
+2016,87G8P2R7+,Office
+2017,87G8P2R7+,Sandwich Place
+2018,87G8P2R7+,Soup Place
+2019,87G8P2R7+,Taco Place
+2020,87G8P2R8+,BBQ Joint
+2021,87G8P2R8+,Bagel Shop
+2022,87G8P2R8+,College Academic Building
+2023,87G8P2R8+,Office
+2024,87G8P2R8+,University
+2025,87G8P2R9+,Bar
+2026,87G8P2R9+,Music Venue
+2027,87G8P2RF+,Bus Station
+2028,87G8P2RF+,College Academic Building
+2029,87G8P2RF+,Medical Center
+2030,87G8P2RF+,Residential Building (Apartment / Condo)
+2031,87G8P2RG+,College Academic Building
+2032,87G8P2RG+,Medical Center
+2033,87G8P2RG+,Stadium
+2034,87G8P2RV+,Bar
+2035,87G8P2RV+,Train Station
+2036,87G8P2V2+,American Restaurant
+2037,87G8P2V2+,Bar
+2038,87G8P2V2+,Building
+2039,87G8P2V2+,Coffee Shop
+2040,87G8P2V2+,Movie Theater
+2041,87G8P2V2+,Neighborhood
+2042,87G8P2V3+,Coffee Shop
+2043,87G8P2V3+,Donut Shop
+2044,87G8P2V3+,Food & Drink Shop
+2045,87G8P2V3+,Gym / Fitness Center
+2046,87G8P2V3+,Italian Restaurant
+2047,87G8P2V3+,Tanning Salon
+2048,87G8P2V3+,Thai Restaurant
+2049,87G8P2V4+,Bar
+2050,87G8P2V4+,Drugstore / Pharmacy
+2051,87G8P2V4+,Electronics Store
+2052,87G8P2V4+,Gym / Fitness Center
+2053,87G8P2V4+,Salad Place
+2054,87G8P2V4+,Subway
+2055,87G8P2V5+,BBQ Joint
+2056,87G8P2V5+,Bar
+2057,87G8P2V5+,Coffee Shop
+2058,87G8P2V5+,Event Space
+2059,87G8P2V5+,Gym / Fitness Center
+2060,87G8P2V6+,Bar
+2061,87G8P2V6+,Food Truck
+2062,87G8P2V6+,Fried Chicken Joint
+2063,87G8P2V6+,Gym / Fitness Center
+2064,87G8P2V6+,Office
+2065,87G8P2V7+,Bar
+2066,87G8P2V7+,Coffee Shop
+2067,87G8P2V7+,Middle Eastern Restaurant
+2068,87G8P2V7+,Museum
+2069,87G8P2V8+,American Restaurant
+2070,87G8P2V8+,Bar
+2071,87G8P2V8+,Building
+2072,87G8P2V8+,Coffee Shop
+2073,87G8P2V8+,Food & Drink Shop
+2074,87G8P2V8+,French Restaurant
+2075,87G8P2V8+,Gym / Fitness Center
+2076,87G8P2V8+,Hotel
+2077,87G8P2V8+,Office
+2078,87G8P2V8+,Subway
+2079,87G8P2V9+,BBQ Joint
+2080,87G8P2V9+,Bar
+2081,87G8P2V9+,Breakfast Spot
+2082,87G8P2V9+,College Academic Building
+2083,87G8P2V9+,Food & Drink Shop
+2084,87G8P2V9+,General College & University
+2085,87G8P2V9+,Gym / Fitness Center
+2086,87G8P2V9+,Pizza Place
+2087,87G8P2V9+,Sandwich Place
+2088,87G8P2V9+,Sushi Restaurant
+2089,87G8P2VC+,Bar
+2090,87G8P2VF+,Bar
+2091,87G8P2VF+,Bus Station
+2092,87G8P2VF+,Coffee Shop
+2093,87G8P2VF+,Movie Theater
+2094,87G8P2VG+,Bagel Shop
+2095,87G8P2VG+,Deli / Bodega
+2096,87G8P2VG+,Medical Center
+2097,87G8P2VG+,Sandwich Place
+2098,87G8P2VH+,Ferry
+2099,87G8P2VH+,Neighborhood
+2100,87G8P2VM+,Bridge
+2101,87G8P2VM+,Ferry
+2102,87G8P2VM+,Road
+2103,87G8P2VR+,Park
+2104,87G8P2VW+,Pizza Place
+2105,87G8P2W2+,BBQ Joint
+2106,87G8P2W2+,Bar
+2107,87G8P2W2+,Comedy Club
+2108,87G8P2W2+,Gym / Fitness Center
+2109,87G8P2W2+,Neighborhood
+2110,87G8P2W2+,Subway
+2111,87G8P2W3+,College Academic Building
+2112,87G8P2W4+,Bar
+2113,87G8P2W4+,Coffee Shop
+2114,87G8P2W4+,Gym / Fitness Center
+2115,87G8P2W4+,Mexican Restaurant
+2116,87G8P2W4+,Office
+2117,87G8P2W4+,Performing Arts Venue
+2118,87G8P2W4+,University
+2119,87G8P2W5+,Bar
+2120,87G8P2W5+,Café
+2121,87G8P2W5+,Coffee Shop
+2122,87G8P2W5+,Office
+2123,87G8P2W6+,American Restaurant
+2124,87G8P2W6+,Coffee Shop
+2125,87G8P2W6+,Hotel
+2126,87G8P2W6+,Sandwich Place
+2127,87G8P2W6+,Seafood Restaurant
+2128,87G8P2W7+,Deli / Bodega
+2129,87G8P2W7+,Office
+2130,87G8P2W7+,Sushi Restaurant
+2131,87G8P2W8+,Bank
+2132,87G8P2W8+,Bar
+2133,87G8P2W8+,Café
+2134,87G8P2W8+,Coffee Shop
+2135,87G8P2W8+,Convenience Store
+2136,87G8P2W8+,Mediterranean Restaurant
+2137,87G8P2W8+,Mexican Restaurant
+2138,87G8P2W8+,Office
+2139,87G8P2W8+,Other Great Outdoors
+2140,87G8P2W9+,American Restaurant
+2141,87G8P2W9+,Arts & Entertainment
+2142,87G8P2W9+,Bank
+2143,87G8P2W9+,Coffee Shop
+2144,87G8P2W9+,College Academic Building
+2145,87G8P2W9+,Donut Shop
+2146,87G8P2W9+,General College & University
+2147,87G8P2W9+,Gym / Fitness Center
+2148,87G8P2W9+,Office
+2149,87G8P2W9+,Sandwich Place
+2150,87G8P2W9+,Subway
+2151,87G8P2W9+,University
+2152,87G8P2WC+,Bar
+2153,87G8P2WC+,Burrito Place
+2154,87G8P2WC+,Coffee Shop
+2155,87G8P2WC+,College Academic Building
+2156,87G8P2WC+,Deli / Bodega
+2157,87G8P2WC+,Drugstore / Pharmacy
+2158,87G8P2WC+,Neighborhood
+2159,87G8P2WC+,Other Great Outdoors
+2160,87G8P2WC+,Sandwich Place
+2161,87G8P2WF+,Gym / Fitness Center
+2162,87G8P2WF+,Hotel
+2163,87G8P2WJ+,Other Great Outdoors
+2164,87G8P2WV+,Food & Drink Shop
+2165,87G8P2WV+,Other Great Outdoors
+2166,87G8P2WW+,Home (private)
+2167,87G8P2X2+,Comedy Club
+2168,87G8P2X2+,Food & Drink Shop
+2169,87G8P2X4+,Bakery
+2170,87G8P2X4+,Bar
+2171,87G8P2X4+,Burger Joint
+2172,87G8P2X4+,Gym / Fitness Center
+2173,87G8P2X5+,Burrito Place
+2174,87G8P2X5+,Café
+2175,87G8P2X5+,Donut Shop
+2176,87G8P2X5+,Food & Drink Shop
+2177,87G8P2X5+,Gym / Fitness Center
+2178,87G8P2X5+,Hotel
+2179,87G8P2X5+,Office
+2180,87G8P2X5+,Train Station
+2181,87G8P2X6+,Bar
+2182,87G8P2X6+,Clothing Store
+2183,87G8P2X6+,Food & Drink Shop
+2184,87G8P2X6+,Gym / Fitness Center
+2185,87G8P2X6+,Jewelry Store
+2186,87G8P2X6+,Mall
+2187,87G8P2X6+,Miscellaneous Shop
+2188,87G8P2X6+,Neighborhood
+2189,87G8P2X6+,Office
+2190,87G8P2X6+,Park
+2191,87G8P2X6+,Plaza
+2192,87G8P2X6+,Subway
+2193,87G8P2X6+,Train Station
+2194,87G8P2X7+,American Restaurant
+2195,87G8P2X7+,Asian Restaurant
+2196,87G8P2X7+,Bakery
+2197,87G8P2X7+,Bar
+2198,87G8P2X7+,Building
+2199,87G8P2X7+,City
+2200,87G8P2X7+,Clothing Store
+2201,87G8P2X7+,Coffee Shop
+2202,87G8P2X7+,Ice Cream Shop
+2203,87G8P2X7+,Korean Restaurant
+2204,87G8P2X7+,Mexican Restaurant
+2205,87G8P2X7+,Neighborhood
+2206,87G8P2X7+,Office
+2207,87G8P2X7+,Pizza Place
+2208,87G8P2X8+,Bar
+2209,87G8P2X8+,Coffee Shop
+2210,87G8P2X8+,Library
+2211,87G8P2X8+,Office
+2212,87G8P2X9+,Italian Restaurant
+2213,87G8P2X9+,Office
+2214,87G8P2X9+,Vegetarian / Vegan Restaurant
+2215,87G8P2XC+,Coffee Shop
+2216,87G8P2XC+,Hotel
+2217,87G8P2XF+,Bar
+2218,87G8P2XF+,Mexican Restaurant
+2219,87G8P2XF+,Office
+2220,87G8P2XF+,Salad Place
+2221,87G8P2XG+,Office
+2222,87G8P2XH+,Bar
+2223,87G8P2XM+,Cemetery
+2224,87G8P2XX+,Other Great Outdoors
+2225,87G8P324+,Residential Building (Apartment / Condo)
+2226,87G8P325+,Gym / Fitness Center
+2227,87G8P325+,Subway
+2228,87G8P325+,Train Station
+2229,87G8P32F+,Professional & Other Places
+2230,87G8P32Q+,Bus Station
+2231,87G8P332+,Bus Station
+2232,87G8P332+,Deli / Bodega
+2233,87G8P332+,General Travel
+2234,87G8P332+,Residential Building (Apartment / Condo)
+2235,87G8P333+,Campground
+2236,87G8P333+,Train Station
+2237,87G8P334+,Athletic & Sport
+2238,87G8P334+,Campground
+2239,87G8P334+,Miscellaneous Shop
+2240,87G8P334+,Movie Theater
+2241,87G8P334+,Residential Building (Apartment / Condo)
+2242,87G8P335+,Home (private)
+2243,87G8P335+,Miscellaneous Shop
+2244,87G8P339+,Diner
+2245,87G8P339+,Home (private)
+2246,87G8P33F+,Bar
+2247,87G8P342+,Park
+2248,87G8P342+,Subway
+2249,87G8P343+,Residential Building (Apartment / Condo)
+2250,87G8P348+,Bar
+2251,87G8P348+,Pizza Place
+2252,87G8P34G+,Food & Drink Shop
+2253,87G8P34H+,Bar
+2254,87G8P355+,Subway
+2255,87G8P362+,Bar
+2256,87G8P362+,Coffee Shop
+2257,87G8P363+,Bar
+2258,87G8P364+,Smoke Shop
+2259,87G8P372+,Bagel Shop
+2260,87G8P372+,Bar
+2261,87G8P372+,Other Great Outdoors
+2262,87G8P372+,Pizza Place
+2263,87G8P372+,Southern / Soul Food Restaurant
+2264,87G8P37X+,Moving Target
+2265,87G8P382+,Bakery
+2266,87G8P382+,Deli / Bodega
+2267,87G8P382+,General Travel
+2268,87G8P382+,Smoke Shop
+2269,87G8P384+,Coffee Shop
+2270,87G8P386+,Other Great Outdoors
+2271,87G8P393+,Bar
+2272,87G8P3C2+,Bar
+2273,87G8P3F5+,Home (private)
+2274,87G8P3G3+,Playground
+2275,87G8P3HC+,Bridge
+2276,87G8P3QV+,Home (private)
+2277,87G8P3QW+,Athletic & Sport
+2278,87G8P3V7+,College Academic Building
+2279,87G8P3V7+,Community College
+2280,87G8P3V8+,College & University
+2281,87G8P3V8+,Community College
+2282,87G8P3V8+,Food & Drink Shop
+2283,87G8P3V8+,Other Great Outdoors
+2284,87G8P3V9+,Subway
+2285,87G8P3VG+,Donut Shop
+2286,87G8P3VG+,Fast Food Restaurant
+2287,87G8P3VG+,Subway
+2288,87G8P3VJ+,Coffee Shop
+2289,87G8P3VM+,Park
+2290,87G8P3VQ+,Subway
+2291,87G8P3W2+,Art Museum
+2292,87G8P3W2+,Neighborhood
+2293,87G8P3W3+,Art Museum
+2294,87G8P3W3+,Subway
+2295,87G8P3W4+,Food & Drink Shop
+2296,87G8P3W4+,Office
+2297,87G8P3W9+,Train Station
+2298,87G8P3WJ+,Neighborhood
+2299,87G8P3WP+,Café
+2300,87G8P3WW+,Donut Shop
+2301,87G8P3WW+,Neighborhood
+2302,87G8P3WW+,Subway
+2303,87G8P3WW+,Train Station
+2304,87G8P3WX+,Train Station
+2305,87G8P3X3+,Subway
+2306,87G8P3X5+,Bar
+2307,87G8P3X6+,Subway
+2308,87G8P3X9+,Train Station
+2309,87G8P3XF+,Light Rail
+2310,87G8P3XQ+,Office
+2311,87G8P443+,Bus Station
+2312,87G8P443+,Food & Drink Shop
+2313,87G8P44W+,Food & Drink Shop
+2314,87G8P45J+,Movie Theater
+2315,87G8P45R+,Bakery
+2316,87G8P45R+,Road
+2317,87G8P46R+,Food & Drink Shop
+2318,87G8P46V+,Medical Center
+2319,87G8P46X+,Convenience Store
+2320,87G8P46X+,Food & Drink Shop
+2321,87G8P47H+,Drugstore / Pharmacy
+2322,87G8P488+,Home (private)
+2323,87G8P48X+,Neighborhood
+2324,87G8P4FH+,Home (private)
+2325,87G8P4FJ+,Coffee Shop
+2326,87G8P4GW+,Coffee Shop
+2327,87G8P4HX+,Food Truck
+2328,87G8P4HX+,Medical Center
+2329,87G8P4J6+,Medical Center
+2330,87G8P4JQ+,Subway
+2331,87G8P4MH+,Mall
+2332,87G8P4MJ+,Toy / Game Store
+2333,87G8P4MP+,BBQ Joint
+2334,87G8P4MP+,Mall
+2335,87G8P4P6+,Gym / Fitness Center
+2336,87G8P4PC+,Road
+2337,87G8P4PF+,Diner
+2338,87G8P4PF+,Road
+2339,87G8P4PG+,Department Store
+2340,87G8P4Q7+,Gym / Fitness Center
+2341,87G8P4QC+,Park
+2342,87G8P4V8+,Bakery
+2343,87G8P4V8+,Coffee Shop
+2344,87G8P4V8+,Food & Drink Shop
+2345,87G8P4V9+,Bakery
+2346,87G8P4V9+,Coffee Shop
+2347,87G8P4V9+,Park
+2348,87G8P4W5+,Neighborhood
+2349,87G8P4W5+,Subway
+2350,87G8P4W5+,Train Station
+2351,87G8P4W6+,Bar
+2352,87G8P4X8+,Subway
+2353,87G8P4X8+,Train Station
+2354,87G8P4XJ+,Subway
+2355,87G8P4XP+,Train Station
+2356,87G8P52X+,Breakfast Spot
+2357,87G8P53J+,Gym / Fitness Center
+2358,87G8P53M+,Elementary School
+2359,87G8P53X+,Breakfast Spot
+2360,87G8P53X+,Fast Food Restaurant
+2361,87G8P549+,Neighborhood
+2362,87G8P54J+,Residential Building (Apartment / Condo)
+2363,87G8P54W+,Breakfast Spot
+2364,87G8P54W+,Bus Station
+2365,87G8P54X+,Breakfast Spot
+2366,87G8P555+,Road
+2367,87G8P559+,Coffee Shop
+2368,87G8P559+,Train Station
+2369,87G8P55H+,Subway
+2370,87G8P55J+,Donut Shop
+2371,87G8P55W+,Bus Station
+2372,87G8P56W+,Bus Station
+2373,87G8P579+,Coffee Shop
+2374,87G8P579+,Gym / Fitness Center
+2375,87G8P579+,Neighborhood
+2376,87G8P579+,Subway
+2377,87G8P579+,Train Station
+2378,87G8P57V+,Bus Station
+2379,87G8P589+,Building
+2380,87G8P58G+,Road
+2381,87G8P594+,Clothing Store
+2382,87G8P594+,Train Station
+2383,87G8P597+,Home (private)
+2384,87G8P5C3+,Bakery
+2385,87G8P5C3+,Coffee Shop
+2386,87G8P5C3+,Fast Food Restaurant
+2387,87G8P5C3+,Gym / Fitness Center
+2388,87G8P5C3+,Neighborhood
+2389,87G8P5C4+,Bus Station
+2390,87G8P5C4+,Coffee Shop
+2391,87G8P5C4+,Donut Shop
+2392,87G8P5C4+,Subway
+2393,87G8P5F2+,Laundry Service
+2394,87G8P5FX+,Home (private)
+2395,87G8P5G9+,Neighborhood
+2396,87G8P5MH+,College Academic Building
+2397,87G8P5MW+,Food & Drink Shop
+2398,87G8P5PH+,College Academic Building
+2399,87G8P5PJ+,College Academic Building
+2400,87G8P5PJ+,University
+2401,87G8P5PM+,College Academic Building
+2402,87G8P5PM+,University
+2403,87G8P5PP+,General Travel
+2404,87G8P5PQ+,Home (private)
+2405,87G8P5QM+,Bus Station
+2406,87G8P5WQ+,Home (private)
+2407,87G8P5WR+,Park
+2408,87G8P622+,Neighborhood
+2409,87G8P622+,Subway
+2410,87G8P623+,Bus Station
+2411,87G8P623+,University
+2412,87G8P62F+,Home (private)
+2413,87G8P632+,Bus Station
+2414,87G8P632+,Movie Theater
+2415,87G8P632+,Neighborhood
+2416,87G8P633+,Neighborhood
+2417,87G8P64C+,Train Station
+2418,87G8P652+,Office
+2419,87G8P664+,Subway
+2420,87G8P678+,Subway
+2421,87G8P6C3+,College Academic Building
+2422,87G8P6C4+,College Academic Building
+2423,87G8P6C4+,University
+2424,87G8P6F3+,Building
+2425,87G8P6F3+,College Academic Building
+2426,87G8P6F4+,College Academic Building
+2427,87G8P6G5+,Ice Cream Shop
+2428,87G8P6Q7+,Dessert Shop
+2429,87G8P6Q7+,Residential Building (Apartment / Condo)
+2430,87G8P6R8+,Movie Theater
+2431,87G8P739+,Home (private)
+2432,87G8P73M+,Neighborhood
+2433,87G8P73P+,Neighborhood
+2434,87G8P74P+,Neighborhood
+2435,87G8P75G+,Gas Station / Garage
+2436,87G8P7C5+,Neighborhood
+2437,87G8P7F4+,Neighborhood
+2438,87G8P7F5+,Neighborhood
+2439,87G8P7F9+,Home (private)
+2440,87G8P7FV+,Train Station
+2441,87G8P7G5+,Home (private)
+2442,87G8P7G9+,Military Base
+2443,87G8P7G9+,Temple
+2444,87G8P7GC+,Playground
+2445,87G8P7GH+,Bank
+2446,87G8P7GH+,Deli / Bodega
+2447,87G8P7JJ+,Home (private)
+2448,87G8P7MP+,Bar
+2449,87G8P7V9+,Road
+2450,87G8P8J4+,Gym / Fitness Center
+2451,87G8Q224+,BBQ Joint
+2452,87G8Q224+,Bar
+2453,87G8Q224+,Building
+2454,87G8Q224+,Bus Station
+2455,87G8Q224+,Coffee Shop
+2456,87G8Q224+,Diner
+2457,87G8Q224+,Drugstore / Pharmacy
+2458,87G8Q224+,Mexican Restaurant
+2459,87G8Q224+,Movie Theater
+2460,87G8Q224+,Music Venue
+2461,87G8Q224+,Post Office
+2462,87G8Q224+,Stadium
+2463,87G8Q224+,Sushi Restaurant
+2464,87G8Q224+,Train Station
+2465,87G8Q225+,Bagel Shop
+2466,87G8Q225+,Bar
+2467,87G8Q225+,Clothing Store
+2468,87G8Q225+,Coffee Shop
+2469,87G8Q225+,Department Store
+2470,87G8Q225+,Electronics Store
+2471,87G8Q225+,General Entertainment
+2472,87G8Q225+,Hotel
+2473,87G8Q225+,Latin American Restaurant
+2474,87G8Q225+,Medical Center
+2475,87G8Q225+,Music Venue
+2476,87G8Q225+,Office
+2477,87G8Q225+,Stadium
+2478,87G8Q225+,Subway
+2479,87G8Q225+,Train Station
+2480,87G8Q226+,Clothing Store
+2481,87G8Q226+,Department Store
+2482,87G8Q226+,Home (private)
+2483,87G8Q226+,Office
+2484,87G8Q227+,Bar
+2485,87G8Q227+,Coffee Shop
+2486,87G8Q227+,Drugstore / Pharmacy
+2487,87G8Q227+,Smoke Shop
+2488,87G8Q227+,Steakhouse
+2489,87G8Q228+,Building
+2490,87G8Q228+,Café
+2491,87G8Q228+,Department Store
+2492,87G8Q228+,Office
+2493,87G8Q228+,Other Great Outdoors
+2494,87G8Q229+,Deli / Bodega
+2495,87G8Q229+,General College & University
+2496,87G8Q229+,Library
+2497,87G8Q229+,Office
+2498,87G8Q229+,Sushi Restaurant
+2499,87G8Q22C+,Café
+2500,87G8Q22C+,Office
+2501,87G8Q22F+,Bar
+2502,87G8Q22F+,Building
+2503,87G8Q22F+,Coffee Shop
+2504,87G8Q22F+,Cupcake Shop
+2505,87G8Q22F+,Food & Drink Shop
+2506,87G8Q22F+,Gym / Fitness Center
+2507,87G8Q22F+,Office
+2508,87G8Q22F+,Sandwich Place
+2509,87G8Q22F+,Steakhouse
+2510,87G8Q22F+,Subway
+2511,87G8Q22G+,Coffee Shop
+2512,87G8Q22G+,Mexican Restaurant
+2513,87G8Q22G+,Office
+2514,87G8Q22G+,Sandwich Place
+2515,87G8Q22H+,Food & Drink Shop
+2516,87G8Q232+,Building
+2517,87G8Q232+,Café
+2518,87G8Q233+,Camera Store
+2519,87G8Q234+,American Restaurant
+2520,87G8Q234+,Coffee Shop
+2521,87G8Q234+,Donut Shop
+2522,87G8Q234+,Food & Drink Shop
+2523,87G8Q234+,Hotel
+2524,87G8Q234+,Music Venue
+2525,87G8Q234+,Office
+2526,87G8Q234+,Sandwich Place
+2527,87G8Q235+,Office
+2528,87G8Q235+,Performing Arts Venue
+2529,87G8Q236+,Bookstore
+2530,87G8Q236+,Coffee Shop
+2531,87G8Q236+,Deli / Bodega
+2532,87G8Q236+,Gym / Fitness Center
+2533,87G8Q236+,Mexican Restaurant
+2534,87G8Q236+,Neighborhood
+2535,87G8Q236+,Office
+2536,87G8Q236+,Salad Place
+2537,87G8Q236+,Sandwich Place
+2538,87G8Q237+,Bar
+2539,87G8Q237+,Building
+2540,87G8Q237+,Burrito Place
+2541,87G8Q237+,Coffee Shop
+2542,87G8Q237+,Deli / Bodega
+2543,87G8Q237+,Food Truck
+2544,87G8Q237+,Gym / Fitness Center
+2545,87G8Q237+,Office
+2546,87G8Q237+,Other Nightlife
+2547,87G8Q238+,Athletic & Sport
+2548,87G8Q238+,Bar
+2549,87G8Q238+,Bookstore
+2550,87G8Q238+,Clothing Store
+2551,87G8Q238+,Coffee Shop
+2552,87G8Q238+,Deli / Bodega
+2553,87G8Q238+,Government Building
+2554,87G8Q238+,Office
+2555,87G8Q238+,Other Great Outdoors
+2556,87G8Q238+,Park
+2557,87G8Q239+,Bar
+2558,87G8Q239+,Clothing Store
+2559,87G8Q239+,Electronics Store
+2560,87G8Q239+,Gym / Fitness Center
+2561,87G8Q239+,Library
+2562,87G8Q239+,Mexican Restaurant
+2563,87G8Q239+,Office
+2564,87G8Q239+,Other Great Outdoors
+2565,87G8Q239+,Park
+2566,87G8Q239+,University
+2567,87G8Q23C+,Clothing Store
+2568,87G8Q23C+,Coffee Shop
+2569,87G8Q23C+,Drugstore / Pharmacy
+2570,87G8Q23C+,General College & University
+2571,87G8Q23C+,Sandwich Place
+2572,87G8Q23C+,Seafood Restaurant
+2573,87G8Q23F+,Café
+2574,87G8Q23F+,Coffee Shop
+2575,87G8Q23F+,Electronics Store
+2576,87G8Q23F+,Government Building
+2577,87G8Q23F+,Gym / Fitness Center
+2578,87G8Q23F+,Hot Dog Joint
+2579,87G8Q23F+,Miscellaneous Shop
+2580,87G8Q23F+,Office
+2581,87G8Q23F+,Train Station
+2582,87G8Q23G+,Bar
+2583,87G8Q23G+,Bookstore
+2584,87G8Q23G+,Building
+2585,87G8Q23G+,Burger Joint
+2586,87G8Q23G+,Coffee Shop
+2587,87G8Q23G+,Convention Center
+2588,87G8Q23G+,German Restaurant
+2589,87G8Q23G+,Gym / Fitness Center
+2590,87G8Q23G+,Hardware Store
+2591,87G8Q23G+,Hotel
+2592,87G8Q23G+,Japanese Restaurant
+2593,87G8Q23G+,Library
+2594,87G8Q23G+,Office
+2595,87G8Q23G+,Other Great Outdoors
+2596,87G8Q23G+,Parking
+2597,87G8Q23G+,Post Office
+2598,87G8Q23G+,Ramen /  Noodle House
+2599,87G8Q23G+,Rest Area
+2600,87G8Q23G+,Tea Room
+2601,87G8Q23H+,Office
+2602,87G8Q23H+,Plaza
+2603,87G8Q23H+,Residential Building (Apartment / Condo)
+2604,87G8Q23J+,Gym / Fitness Center
+2605,87G8Q23R+,Road
+2606,87G8Q242+,Café
+2607,87G8Q242+,Residential Building (Apartment / Condo)
+2608,87G8Q243+,Bus Station
+2609,87G8Q243+,General Entertainment
+2610,87G8Q244+,American Restaurant
+2611,87G8Q244+,Bowling Alley
+2612,87G8Q244+,Bus Station
+2613,87G8Q244+,Office
+2614,87G8Q244+,Ramen /  Noodle House
+2615,87G8Q245+,Bakery
+2616,87G8Q245+,Bank
+2617,87G8Q245+,Bar
+2618,87G8Q245+,Burger Joint
+2619,87G8Q245+,Bus Station
+2620,87G8Q245+,Café
+2621,87G8Q245+,Coffee Shop
+2622,87G8Q245+,Drugstore / Pharmacy
+2623,87G8Q245+,General Travel
+2624,87G8Q245+,Office
+2625,87G8Q245+,Road
+2626,87G8Q246+,American Restaurant
+2627,87G8Q246+,Arcade
+2628,87G8Q246+,BBQ Joint
+2629,87G8Q246+,Burger Joint
+2630,87G8Q246+,Coffee Shop
+2631,87G8Q246+,Donut Shop
+2632,87G8Q246+,Event Space
+2633,87G8Q246+,Fast Food Restaurant
+2634,87G8Q246+,General Travel
+2635,87G8Q246+,Gym / Fitness Center
+2636,87G8Q246+,Hotel
+2637,87G8Q246+,Mexican Restaurant
+2638,87G8Q246+,Movie Theater
+2639,87G8Q246+,Road
+2640,87G8Q246+,Scenic Lookout
+2641,87G8Q246+,Subway
+2642,87G8Q247+,American Restaurant
+2643,87G8Q247+,Burger Joint
+2644,87G8Q247+,Café
+2645,87G8Q247+,Coffee Shop
+2646,87G8Q247+,Food & Drink Shop
+2647,87G8Q247+,Office
+2648,87G8Q247+,Other Great Outdoors
+2649,87G8Q247+,Plaza
+2650,87G8Q247+,Salad Place
+2651,87G8Q247+,Seafood Restaurant
+2652,87G8Q247+,Theater
+2653,87G8Q247+,Toy / Game Store
+2654,87G8Q248+,Bank
+2655,87G8Q248+,Bar
+2656,87G8Q248+,Coffee Shop
+2657,87G8Q248+,Drugstore / Pharmacy
+2658,87G8Q248+,Historic Site
+2659,87G8Q248+,Office
+2660,87G8Q248+,Taxi
+2661,87G8Q249+,Gym / Fitness Center
+2662,87G8Q249+,Office
+2663,87G8Q24C+,Bar
+2664,87G8Q24C+,Bookstore
+2665,87G8Q24C+,Coffee Shop
+2666,87G8Q24C+,Office
+2667,87G8Q24C+,Restaurant
+2668,87G8Q24F+,Coffee Shop
+2669,87G8Q24F+,Office
+2670,87G8Q24G+,Gym / Fitness Center
+2671,87G8Q24G+,Hotel
+2672,87G8Q24G+,Office
+2673,87G8Q24H+,Bagel Shop
+2674,87G8Q24H+,Bar
+2675,87G8Q24H+,Gym / Fitness Center
+2676,87G8Q24H+,Hotel
+2677,87G8Q24H+,Mexican Restaurant
+2678,87G8Q24H+,Neighborhood
+2679,87G8Q24H+,Office
+2680,87G8Q24H+,Other Great Outdoors
+2681,87G8Q24J+,American Restaurant
+2682,87G8Q24J+,Bar
+2683,87G8Q24J+,Burrito Place
+2684,87G8Q24J+,Coffee Shop
+2685,87G8Q24J+,Residential Building (Apartment / Condo)
+2686,87G8Q24M+,Bar
+2687,87G8Q24M+,Gym / Fitness Center
+2688,87G8Q24M+,Smoke Shop
+2689,87G8Q24P+,Diner
+2690,87G8Q24P+,Residential Building (Apartment / Condo)
+2691,87G8Q24W+,Bridge
+2692,87G8Q253+,Building
+2693,87G8Q253+,Bus Station
+2694,87G8Q253+,Gym / Fitness Center
+2695,87G8Q253+,Hotel
+2696,87G8Q254+,Bus Station
+2697,87G8Q254+,Café
+2698,87G8Q254+,Food & Drink Shop
+2699,87G8Q255+,Bar
+2700,87G8Q255+,Bus Station
+2701,87G8Q255+,Coffee Shop
+2702,87G8Q255+,Diner
+2703,87G8Q255+,Food & Drink Shop
+2704,87G8Q255+,Mexican Restaurant
+2705,87G8Q255+,Residential Building (Apartment / Condo)
+2706,87G8Q256+,Bar
+2707,87G8Q256+,Burger Joint
+2708,87G8Q256+,Coffee Shop
+2709,87G8Q256+,General Travel
+2710,87G8Q256+,Gym / Fitness Center
+2711,87G8Q256+,Hotel
+2712,87G8Q256+,Mexican Restaurant
+2713,87G8Q256+,Office
+2714,87G8Q256+,Theater
+2715,87G8Q257+,American Restaurant
+2716,87G8Q257+,Art Gallery
+2717,87G8Q257+,Bowling Alley
+2718,87G8Q257+,Clothing Store
+2719,87G8Q257+,Coffee Shop
+2720,87G8Q257+,Electronics Store
+2721,87G8Q257+,Fast Food Restaurant
+2722,87G8Q257+,Hotel
+2723,87G8Q257+,Italian Restaurant
+2724,87G8Q257+,Music Venue
+2725,87G8Q257+,Office
+2726,87G8Q257+,Other Great Outdoors
+2727,87G8Q257+,Theater
+2728,87G8Q258+,Bar
+2729,87G8Q258+,Coffee Shop
+2730,87G8Q258+,Cuban Restaurant
+2731,87G8Q258+,Hotel
+2732,87G8Q258+,Italian Restaurant
+2733,87G8Q258+,Mexican Restaurant
+2734,87G8Q258+,Office
+2735,87G8Q259+,Bakery
+2736,87G8Q259+,Bank
+2737,87G8Q259+,City
+2738,87G8Q259+,Concert Hall
+2739,87G8Q259+,Event Space
+2740,87G8Q259+,Fast Food Restaurant
+2741,87G8Q259+,General Entertainment
+2742,87G8Q259+,Gym / Fitness Center
+2743,87G8Q259+,Office
+2744,87G8Q259+,Other Great Outdoors
+2745,87G8Q259+,Performing Arts Venue
+2746,87G8Q259+,Sandwich Place
+2747,87G8Q259+,Steakhouse
+2748,87G8Q259+,Subway
+2749,87G8Q25C+,Bar
+2750,87G8Q25C+,Building
+2751,87G8Q25C+,Burger Joint
+2752,87G8Q25C+,Coffee Shop
+2753,87G8Q25C+,Concert Hall
+2754,87G8Q25C+,Government Building
+2755,87G8Q25C+,Gym / Fitness Center
+2756,87G8Q25C+,Office
+2757,87G8Q25C+,Performing Arts Venue
+2758,87G8Q25C+,Plaza
+2759,87G8Q25C+,Road
+2760,87G8Q25C+,Steakhouse
+2761,87G8Q25F+,Church
+2762,87G8Q25F+,Clothing Store
+2763,87G8Q25F+,Department Store
+2764,87G8Q25F+,Office
+2765,87G8Q25F+,Sculpture Garden
+2766,87G8Q25F+,Spa / Massage
+2767,87G8Q25H+,Coffee Shop
+2768,87G8Q25H+,Donut Shop
+2769,87G8Q25H+,Gym / Fitness Center
+2770,87G8Q25H+,Miscellaneous Shop
+2771,87G8Q25H+,Sandwich Place
+2772,87G8Q25J+,American Restaurant
+2773,87G8Q25J+,Bookstore
+2774,87G8Q25J+,Residential Building (Apartment / Condo)
+2775,87G8Q25J+,Subway
+2776,87G8Q25M+,Gym / Fitness Center
+2777,87G8Q25M+,Home (private)
+2778,87G8Q25P+,Caribbean Restaurant
+2779,87G8Q25P+,Drugstore / Pharmacy
+2780,87G8Q25P+,Gym / Fitness Center
+2781,87G8Q25Q+,Bar
+2782,87G8Q25Q+,Food & Drink Shop
+2783,87G8Q25Q+,Gym / Fitness Center
+2784,87G8Q25Q+,Sushi Restaurant
+2785,87G8Q25R+,Bridge
+2786,87G8Q25W+,Subway
+2787,87G8Q25X+,American Restaurant
+2788,87G8Q262+,Building
+2789,87G8Q262+,Residential Building (Apartment / Condo)
+2790,87G8Q263+,Bar
+2791,87G8Q263+,Other Great Outdoors
+2792,87G8Q264+,American Restaurant
+2793,87G8Q264+,Bar
+2794,87G8Q264+,Latin American Restaurant
+2795,87G8Q265+,BBQ Joint
+2796,87G8Q265+,Bakery
+2797,87G8Q265+,Bar
+2798,87G8Q265+,Burger Joint
+2799,87G8Q265+,Coffee Shop
+2800,87G8Q265+,Scenic Lookout
+2801,87G8Q266+,American Restaurant
+2802,87G8Q266+,Burger Joint
+2803,87G8Q266+,Coffee Shop
+2804,87G8Q266+,Home (private)
+2805,87G8Q267+,Bar
+2806,87G8Q267+,Food & Drink Shop
+2807,87G8Q267+,Gym / Fitness Center
+2808,87G8Q267+,Neighborhood
+2809,87G8Q267+,Theater
+2810,87G8Q268+,Bar
+2811,87G8Q268+,Café
+2812,87G8Q268+,Candy Store
+2813,87G8Q268+,Coffee Shop
+2814,87G8Q268+,Fast Food Restaurant
+2815,87G8Q268+,Gym / Fitness Center
+2816,87G8Q268+,Hotel
+2817,87G8Q268+,Office
+2818,87G8Q268+,Sandwich Place
+2819,87G8Q268+,Subway
+2820,87G8Q269+,Concert Hall
+2821,87G8Q269+,Event Space
+2822,87G8Q269+,Office
+2823,87G8Q269+,Performing Arts Venue
+2824,87G8Q269+,Sandwich Place
+2825,87G8Q26C+,Chinese Restaurant
+2826,87G8Q26C+,Food Truck
+2827,87G8Q26C+,Hotel
+2828,87G8Q26C+,Office
+2829,87G8Q26C+,Steakhouse
+2830,87G8Q26F+,Art Museum
+2831,87G8Q26F+,Building
+2832,87G8Q26F+,Burger Joint
+2833,87G8Q26F+,Church
+2834,87G8Q26F+,Clothing Store
+2835,87G8Q26F+,Jewelry Store
+2836,87G8Q26F+,Office
+2837,87G8Q26G+,Clothing Store
+2838,87G8Q26G+,Coffee Shop
+2839,87G8Q26G+,Office
+2840,87G8Q26J+,Clothing Store
+2841,87G8Q26J+,Coffee Shop
+2842,87G8Q26J+,Department Store
+2843,87G8Q26J+,Furniture / Home Store
+2844,87G8Q26J+,Office
+2845,87G8Q26J+,Residential Building (Apartment / Condo)
+2846,87G8Q26M+,Bakery
+2847,87G8Q26M+,Bank
+2848,87G8Q26M+,Breakfast Spot
+2849,87G8Q26M+,Candy Store
+2850,87G8Q26M+,Gym / Fitness Center
+2851,87G8Q26M+,Hardware Store
+2852,87G8Q26P+,General Travel
+2853,87G8Q26P+,Gym / Fitness Center
+2854,87G8Q26P+,Residential Building (Apartment / Condo)
+2855,87G8Q26R+,River
+2856,87G8Q272+,Bar
+2857,87G8Q272+,Museum
+2858,87G8Q273+,Office
+2859,87G8Q274+,Bar
+2860,87G8Q276+,Bar
+2861,87G8Q276+,Burger Joint
+2862,87G8Q276+,Burrito Place
+2863,87G8Q276+,Deli / Bodega
+2864,87G8Q276+,Diner
+2865,87G8Q276+,Food & Drink Shop
+2866,87G8Q276+,Korean Restaurant
+2867,87G8Q276+,Latin American Restaurant
+2868,87G8Q276+,Mexican Restaurant
+2869,87G8Q276+,Neighborhood
+2870,87G8Q276+,Thai Restaurant
+2871,87G8Q276+,Theater
+2872,87G8Q276+,Thrift / Vintage Store
+2873,87G8Q277+,American Restaurant
+2874,87G8Q277+,Bar
+2875,87G8Q277+,Sushi Restaurant
+2876,87G8Q278+,Bar
+2877,87G8Q278+,Burger Joint
+2878,87G8Q278+,Coffee Shop
+2879,87G8Q278+,Cuban Restaurant
+2880,87G8Q278+,Music Venue
+2881,87G8Q278+,Office
+2882,87G8Q278+,Theater
+2883,87G8Q279+,Hotel
+2884,87G8Q279+,Movie Theater
+2885,87G8Q279+,Office
+2886,87G8Q279+,Subway
+2887,87G8Q27C+,Bar
+2888,87G8Q27C+,Gym / Fitness Center
+2889,87G8Q27C+,Movie Theater
+2890,87G8Q27C+,Office
+2891,87G8Q27C+,Theater
+2892,87G8Q27G+,Bus Station
+2893,87G8Q27G+,Clothing Store
+2894,87G8Q27G+,Department Store
+2895,87G8Q27G+,Electronics Store
+2896,87G8Q27G+,Food & Drink Shop
+2897,87G8Q27G+,Hotel
+2898,87G8Q27G+,Jewelry Store
+2899,87G8Q27G+,Office
+2900,87G8Q27G+,Sporting Goods Shop
+2901,87G8Q27G+,Subway
+2902,87G8Q27G+,Toy / Game Store
+2903,87G8Q27H+,Bar
+2904,87G8Q27H+,Building
+2905,87G8Q27H+,Department Store
+2906,87G8Q27H+,Furniture / Home Store
+2907,87G8Q27H+,Gym / Fitness Center
+2908,87G8Q27H+,Theater
+2909,87G8Q27J+,Café
+2910,87G8Q27J+,Cupcake Shop
+2911,87G8Q27J+,Furniture / Home Store
+2912,87G8Q27J+,Subway
+2913,87G8Q27M+,Gym / Fitness Center
+2914,87G8Q27M+,Subway
+2915,87G8Q27R+,Coffee Shop
+2916,87G8Q27R+,Elementary School
+2917,87G8Q27R+,High School
+2918,87G8Q27V+,Medical Center
+2919,87G8Q27W+,Medical Center
+2920,87G8Q286+,American Restaurant
+2921,87G8Q286+,Bar
+2922,87G8Q287+,Bar
+2923,87G8Q287+,Mexican Restaurant
+2924,87G8Q288+,Bar
+2925,87G8Q288+,Building
+2926,87G8Q288+,Donut Shop
+2927,87G8Q288+,Fast Food Restaurant
+2928,87G8Q289+,Concert Hall
+2929,87G8Q289+,Food & Drink Shop
+2930,87G8Q289+,Office
+2931,87G8Q289+,Subway
+2932,87G8Q289+,Wings Joint
+2933,87G8Q28C+,Chinese Restaurant
+2934,87G8Q28C+,French Restaurant
+2935,87G8Q28F+,Hotel
+2936,87G8Q28G+,Other Great Outdoors
+2937,87G8Q28M+,Art Gallery
+2938,87G8Q28M+,Home (private)
+2939,87G8Q28P+,Burger Joint
+2940,87G8Q28P+,Coffee Shop
+2941,87G8Q28P+,Gym / Fitness Center
+2942,87G8Q28P+,Mexican Restaurant
+2943,87G8Q28Q+,High School
+2944,87G8Q28Q+,Park
+2945,87G8Q28R+,Café
+2946,87G8Q28R+,Gym / Fitness Center
+2947,87G8Q28R+,High School
+2948,87G8Q28R+,Other Great Outdoors
+2949,87G8Q28R+,Residential Building (Apartment / Condo)
+2950,87G8Q28R+,School
+2951,87G8Q28V+,Gym / Fitness Center
+2952,87G8Q293+,Convention Center
+2953,87G8Q294+,Concert Hall
+2954,87G8Q295+,Concert Hall
+2955,87G8Q295+,Office
+2956,87G8Q297+,Gym / Fitness Center
+2957,87G8Q297+,Medical Center
+2958,87G8Q298+,Coffee Shop
+2959,87G8Q298+,Comedy Club
+2960,87G8Q298+,University
+2961,87G8Q299+,American Restaurant
+2962,87G8Q299+,Building
+2963,87G8Q299+,Coffee Shop
+2964,87G8Q299+,Food & Drink Shop
+2965,87G8Q299+,Food Truck
+2966,87G8Q299+,Furniture / Home Store
+2967,87G8Q299+,Gym / Fitness Center
+2968,87G8Q299+,Mall
+2969,87G8Q299+,Park
+2970,87G8Q299+,Plaza
+2971,87G8Q299+,Subway
+2972,87G8Q29C+,Park
+2973,87G8Q29J+,Clothing Store
+2974,87G8Q29M+,Nursery School
+2975,87G8Q29P+,Road
+2976,87G8Q29P+,Subway
+2977,87G8Q29Q+,Food & Drink Shop
+2978,87G8Q29V+,Burger Joint
+2979,87G8Q29V+,Music Venue
+2980,87G8Q29W+,Bar
+2981,87G8Q29X+,Gym / Fitness Center
+2982,87G8Q2C4+,Road
+2983,87G8Q2C6+,College Academic Building
+2984,87G8Q2C7+,College Academic Building
+2985,87G8Q2C7+,Diner
+2986,87G8Q2C8+,College Academic Building
+2987,87G8Q2C8+,Event Space
+2988,87G8Q2C8+,General Entertainment
+2989,87G8Q2C8+,Ice Cream Shop
+2990,87G8Q2C8+,Law School
+2991,87G8Q2C8+,Mexican Restaurant
+2992,87G8Q2C8+,Park
+2993,87G8Q2C8+,Performing Arts Venue
+2994,87G8Q2C8+,Plaza
+2995,87G8Q2C8+,Residential Building (Apartment / Condo)
+2996,87G8Q2C8+,Theater
+2997,87G8Q2C8+,University
+2998,87G8Q2C9+,Bar
+2999,87G8Q2C9+,Hotel
+3000,87G8Q2C9+,Movie Theater
+3001,87G8Q2CF+,Other Great Outdoors
+3002,87G8Q2CF+,Plaza
+3003,87G8Q2CG+,Park
+3004,87G8Q2CJ+,Park
+3005,87G8Q2CQ+,Coffee Shop
+3006,87G8Q2CR+,Gym / Fitness Center
+3007,87G8Q2CV+,BBQ Joint
+3008,87G8Q2CV+,Bar
+3009,87G8Q2CV+,Gym / Fitness Center
+3010,87G8Q2CX+,Residential Building (Apartment / Condo)
+3011,87G8Q2F8+,Concert Hall
+3012,87G8Q2F8+,Food & Drink Shop
+3013,87G8Q2F8+,Library
+3014,87G8Q2F8+,Movie Theater
+3015,87G8Q2F8+,Performing Arts Venue
+3016,87G8Q2F9+,Coffee Shop
+3017,87G8Q2F9+,Department Store
+3018,87G8Q2F9+,Electronics Store
+3019,87G8Q2F9+,Furniture / Home Store
+3020,87G8Q2F9+,Gym / Fitness Center
+3021,87G8Q2F9+,Movie Theater
+3022,87G8Q2F9+,Office
+3023,87G8Q2F9+,Subway
+3024,87G8Q2FG+,Gym / Fitness Center
+3025,87G8Q2FG+,Park
+3026,87G8Q2FH+,Sculpture Garden
+3027,87G8Q2FP+,Art Museum
+3028,87G8Q2FQ+,Medical Center
+3029,87G8Q2FR+,Coffee Shop
+3030,87G8Q2FR+,Seafood Restaurant
+3031,87G8Q2FR+,Soup Place
+3032,87G8Q2FR+,Subway
+3033,87G8Q2FV+,Neighborhood
+3034,87G8Q2FV+,Synagogue
+3035,87G8Q2FW+,Burrito Place
+3036,87G8Q2FW+,Coffee Shop
+3037,87G8Q2FW+,Mexican Restaurant
+3038,87G8Q2FW+,Residential Building (Apartment / Condo)
+3039,87G8Q2FW+,Seafood Restaurant
+3040,87G8Q2FW+,Synagogue
+3041,87G8Q2G6+,Food Truck
+3042,87G8Q2G6+,Other Great Outdoors
+3043,87G8Q2G8+,Drugstore / Pharmacy
+3044,87G8Q2G8+,Playground
+3045,87G8Q2G9+,Chinese Restaurant
+3046,87G8Q2G9+,Church
+3047,87G8Q2G9+,College Academic Building
+3048,87G8Q2G9+,Residential Building (Apartment / Condo)
+3049,87G8Q2GC+,Burrito Place
+3050,87G8Q2GC+,Diner
+3051,87G8Q2GF+,BBQ Joint
+3052,87G8Q2GF+,Other Great Outdoors
+3053,87G8Q2GF+,Park
+3054,87G8Q2GH+,Moving Target
+3055,87G8Q2GM+,Home (private)
+3056,87G8Q2GV+,Bar
+3057,87G8Q2GV+,Gym / Fitness Center
+3058,87G8Q2GW+,Bar
+3059,87G8Q2GW+,Home (private)
+3060,87G8Q2GW+,Neighborhood
+3061,87G8Q2GX+,Coffee Shop
+3062,87G8Q2H6+,Park
+3063,87G8Q2H7+,Drugstore / Pharmacy
+3064,87G8Q2H8+,Deli / Bodega
+3065,87G8Q2H8+,Gym / Fitness Center
+3066,87G8Q2H9+,Bakery
+3067,87G8Q2H9+,Clothing Store
+3068,87G8Q2H9+,Coffee Shop
+3069,87G8Q2H9+,Food & Drink Shop
+3070,87G8Q2H9+,Food Truck
+3071,87G8Q2H9+,Gym / Fitness Center
+3072,87G8Q2H9+,Mexican Restaurant
+3073,87G8Q2H9+,Subway
+3074,87G8Q2HC+,Bank
+3075,87G8Q2HC+,Bar
+3076,87G8Q2HC+,Coffee Shop
+3077,87G8Q2HC+,Food & Drink Shop
+3078,87G8Q2HC+,Gym / Fitness Center
+3079,87G8Q2HC+,Sandwich Place
+3080,87G8Q2HF+,Drugstore / Pharmacy
+3081,87G8Q2HF+,Gym / Fitness Center
+3082,87G8Q2HF+,Home (private)
+3083,87G8Q2HG+,Italian Restaurant
+3084,87G8Q2HM+,Gym / Fitness Center
+3085,87G8Q2HQ+,Art Museum
+3086,87G8Q2HQ+,Medical Center
+3087,87G8Q2HR+,Bakery
+3088,87G8Q2HV+,Café
+3089,87G8Q2HV+,Clothing Store
+3090,87G8Q2HV+,Coffee Shop
+3091,87G8Q2HV+,College Academic Building
+3092,87G8Q2HV+,Cosmetics Shop
+3093,87G8Q2HV+,Electronics Store
+3094,87G8Q2HV+,Gym / Fitness Center
+3095,87G8Q2HV+,Pet Store
+3096,87G8Q2HV+,Subway
+3097,87G8Q2HW+,Bank
+3098,87G8Q2HW+,Burger Joint
+3099,87G8Q2HW+,Clothing Store
+3100,87G8Q2HW+,Coffee Shop
+3101,87G8Q2HW+,Fast Food Restaurant
+3102,87G8Q2HW+,Food & Drink Shop
+3103,87G8Q2HW+,Gym / Fitness Center
+3104,87G8Q2HW+,Hot Dog Joint
+3105,87G8Q2HW+,Mexican Restaurant
+3106,87G8Q2HW+,Movie Theater
+3107,87G8Q2HX+,Bakery
+3108,87G8Q2HX+,Bar
+3109,87G8Q2HX+,Bus Station
+3110,87G8Q2HX+,Food & Drink Shop
+3111,87G8Q2HX+,French Restaurant
+3112,87G8Q2J7+,Other Great Outdoors
+3113,87G8Q2J9+,Burger Joint
+3114,87G8Q2J9+,Coffee Shop
+3115,87G8Q2J9+,Concert Hall
+3116,87G8Q2J9+,Food & Drink Shop
+3117,87G8Q2J9+,Ice Cream Shop
+3118,87G8Q2JC+,Gym / Fitness Center
+3119,87G8Q2JC+,Restaurant
+3120,87G8Q2JF+,Burger Joint
+3121,87G8Q2JG+,Other Great Outdoors
+3122,87G8Q2JG+,Park
+3123,87G8Q2JG+,Science Museum
+3124,87G8Q2JM+,Park
+3125,87G8Q2JV+,Coffee Shop
+3126,87G8Q2JW+,Asian Restaurant
+3127,87G8Q2JW+,Bar
+3128,87G8Q2M8+,Athletic & Sport
+3129,87G8Q2M8+,Park
+3130,87G8Q2MC+,BBQ Joint
+3131,87G8Q2MC+,Bakery
+3132,87G8Q2MC+,Bar
+3133,87G8Q2MC+,Food & Drink Shop
+3134,87G8Q2MC+,Gym / Fitness Center
+3135,87G8Q2MF+,Bar
+3136,87G8Q2MG+,Latin American Restaurant
+3137,87G8Q2MJ+,Other Great Outdoors
+3138,87G8Q2MQ+,Other Great Outdoors
+3139,87G8Q2MR+,Art Museum
+3140,87G8Q2MR+,Museum
+3141,87G8Q2MR+,Office
+3142,87G8Q2MW+,Coffee Shop
+3143,87G8Q2MW+,Event Space
+3144,87G8Q2MW+,Gym / Fitness Center
+3145,87G8Q2P8+,Beer Garden
+3146,87G8Q2PC+,Bookstore
+3147,87G8Q2PC+,Movie Theater
+3148,87G8Q2PF+,American Restaurant
+3149,87G8Q2PF+,Bar
+3150,87G8Q2PF+,Church
+3151,87G8Q2PF+,Coffee Shop
+3152,87G8Q2PG+,Burger Joint
+3153,87G8Q2PG+,Coffee Shop
+3154,87G8Q2PM+,Home (private)
+3155,87G8Q2PW+,Home (private)
+3156,87G8Q2PX+,Bar
+3157,87G8Q2PX+,Coffee Shop
+3158,87G8Q2PX+,Drugstore / Pharmacy
+3159,87G8Q2PX+,Food & Drink Shop
+3160,87G8Q2PX+,Subway
+3161,87G8Q2QG+,Latin American Restaurant
+3162,87G8Q2QG+,Neighborhood
+3163,87G8Q2RC+,Scenic Lookout
+3164,87G8Q2RG+,Gym / Fitness Center
+3165,87G8Q2RW+,Medical Center
+3166,87G8Q2VG+,Laundry Service
+3167,87G8Q2VH+,Subway
+3168,87G8Q2VM+,Arts & Crafts Store
+3169,87G8Q2VM+,Food & Drink Shop
+3170,87G8Q2VQ+,Residential Building (Apartment / Condo)
+3171,87G8Q2WW+,Home (private)
+3172,87G8Q2XG+,Park
+3173,87G8Q2XP+,Bakery
+3174,87G8Q2XP+,Bar
+3175,87G8Q2XP+,Deli / Bodega
+3176,87G8Q2XQ+,Residential Building (Apartment / Condo)
+3177,87G8Q2XW+,Park
+3178,87G8Q325+,Subway
+3179,87G8Q326+,Government Building
+3180,87G8Q32P+,Food & Drink Shop
+3181,87G8Q32Q+,Office
+3182,87G8Q32R+,Arts & Crafts Store
+3183,87G8Q335+,Subway
+3184,87G8Q33G+,Movie Theater
+3185,87G8Q33H+,Food & Drink Shop
+3186,87G8Q33Q+,Electronics Store
+3187,87G8Q33R+,Coffee Shop
+3188,87G8Q33R+,Fast Food Restaurant
+3189,87G8Q34C+,Residential Building (Apartment / Condo)
+3190,87G8Q34C+,Subway
+3191,87G8Q34G+,American Restaurant
+3192,87G8Q34G+,Bakery
+3193,87G8Q34G+,Beer Garden
+3194,87G8Q34G+,Gym / Fitness Center
+3195,87G8Q34G+,Movie Theater
+3196,87G8Q34H+,Deli / Bodega
+3197,87G8Q34P+,Drugstore / Pharmacy
+3198,87G8Q34P+,Food & Drink Shop
+3199,87G8Q35J+,Bar
+3200,87G8Q35J+,Coffee Shop
+3201,87G8Q35J+,Gastropub
+3202,87G8Q35X+,Bar
+3203,87G8Q36F+,American Restaurant
+3204,87G8Q36F+,Food & Drink Shop
+3205,87G8Q36F+,Subway
+3206,87G8Q36G+,Gym / Fitness Center
+3207,87G8Q36H+,Bagel Shop
+3208,87G8Q36J+,Coffee Shop
+3209,87G8Q36J+,Home (private)
+3210,87G8Q37C+,Gym / Fitness Center
+3211,87G8Q37G+,Building
+3212,87G8Q37M+,American Restaurant
+3213,87G8Q37M+,Bagel Shop
+3214,87G8Q37M+,Gym / Fitness Center
+3215,87G8Q37M+,Mexican Restaurant
+3216,87G8Q37P+,Bar
+3217,87G8Q388+,High School
+3218,87G8Q38G+,Residential Building (Apartment / Condo)
+3219,87G8Q38H+,Bar
+3220,87G8Q38H+,Coffee Shop
+3221,87G8Q38H+,Diner
+3222,87G8Q38H+,Subway
+3223,87G8Q38J+,Bar
+3224,87G8Q38J+,Brazilian Restaurant
+3225,87G8Q38P+,Bar
+3226,87G8Q38P+,Burger Joint
+3227,87G8Q38Q+,Automotive Shop
+3228,87G8Q38Q+,Residential Building (Apartment / Condo)
+3229,87G8Q396+,Food & Drink Shop
+3230,87G8Q39M+,Bar
+3231,87G8Q39M+,College Academic Building
+3232,87G8Q39M+,Garden Center
+3233,87G8Q39M+,Government Building
+3234,87G8Q39M+,Residential Building (Apartment / Condo)
+3235,87G8Q39Q+,Bar
+3236,87G8Q39Q+,Bus Station
+3237,87G8Q39Q+,Coffee Shop
+3238,87G8Q39Q+,Office
+3239,87G8Q3C2+,Coffee Shop
+3240,87G8Q3C9+,City
+3241,87G8Q3C9+,Home (private)
+3242,87G8Q3C9+,Neighborhood
+3243,87G8Q3CC+,Bakery
+3244,87G8Q3CJ+,Subway
+3245,87G8Q3F4+,Park
+3246,87G8Q3F5+,Home (private)
+3247,87G8Q3FM+,Beer Garden
+3248,87G8Q3FP+,Burger Joint
+3249,87G8Q3FR+,Bagel Shop
+3250,87G8Q3G2+,Bar
+3251,87G8Q3G2+,Coffee Shop
+3252,87G8Q3G2+,Drugstore / Pharmacy
+3253,87G8Q3GQ+,Coffee Shop
+3254,87G8Q3GQ+,Gym / Fitness Center
+3255,87G8Q3GQ+,Subway
+3256,87G8Q3GQ+,Train Station
+3257,87G8Q3GR+,Bakery
+3258,87G8Q3GV+,Bakery
+3259,87G8Q3H2+,Bus Station
+3260,87G8Q3H2+,Coffee Shop
+3261,87G8Q3H2+,Food & Drink Shop
+3262,87G8Q3H3+,Deli / Bodega
+3263,87G8Q3H4+,Gym / Fitness Center
+3264,87G8Q3HV+,Home (private)
+3265,87G8Q3HX+,Brewery
+3266,87G8Q3J2+,Bar
+3267,87G8Q3J3+,Drugstore / Pharmacy
+3268,87G8Q3J3+,Gym / Fitness Center
+3269,87G8Q3JF+,Bridge
+3270,87G8Q3JH+,Park
+3271,87G8Q3JJ+,Neighborhood
+3272,87G8Q3M2+,Bagel Shop
+3273,87G8Q3M2+,Residential Building (Apartment / Condo)
+3274,87G8Q3M5+,Home (private)
+3275,87G8Q3P4+,Food & Drink Shop
+3276,87G8Q3Q3+,Fast Food Restaurant
+3277,87G8Q3Q3+,Residential Building (Apartment / Condo)
+3278,87G8Q3R2+,Subway
+3279,87G8Q3R3+,Coffee Shop
+3280,87G8Q3R3+,Food & Drink Shop
+3281,87G8Q3R4+,Gym / Fitness Center
+3282,87G8Q3R4+,School
+3283,87G8Q3R5+,Building
+3284,87G8Q3R6+,Building
+3285,87G8Q3RF+,Harbor / Marina
+3286,87G8Q3RF+,Other Great Outdoors
+3287,87G8Q3V2+,Deli / Bodega
+3288,87G8Q3V2+,Historic Site
+3289,87G8Q3V2+,School
+3290,87G8Q3V4+,Bar
+3291,87G8Q3V4+,Neighborhood
+3292,87G8Q3VF+,Other Great Outdoors
+3293,87G8Q3W2+,Other Great Outdoors
+3294,87G8Q3W5+,Neighborhood
+3295,87G8Q3W8+,Pizza Place
+3296,87G8Q3W9+,Department Store
+3297,87G8Q3W9+,Food & Drink Shop
+3298,87G8Q3X4+,Office
+3299,87G8Q3X9+,Residential Building (Apartment / Condo)
+3300,87G8Q3XG+,Travel & Transport
+3301,87G8Q3XH+,Travel & Transport
+3302,87G8Q42V+,Train Station
+3303,87G8Q433+,Bank
+3304,87G8Q447+,Neighborhood
+3305,87G8Q449+,Caribbean Restaurant
+3306,87G8Q449+,Cuban Restaurant
+3307,87G8Q45W+,Road
+3308,87G8Q47P+,Airport
+3309,87G8Q484+,Home (private)
+3310,87G8Q49Q+,Airport
+3311,87G8Q4CP+,Airport
+3312,87G8Q4F7+,Airport
+3313,87G8Q4FG+,Coffee Shop
+3314,87G8Q4FH+,Airport
+3315,87G8Q4PR+,Office
+3316,87G8Q532+,Parking
+3317,87G8Q533+,Subway
+3318,87G8Q543+,Sculpture Garden
+3319,87G8Q543+,Stadium
+3320,87G8Q547+,Food & Drink Shop
+3321,87G8Q557+,Department Store
+3322,87G8Q558+,Department Store
+3323,87G8Q559+,Neighborhood
+3324,87G8Q559+,Subway
+3325,87G8Q55C+,Bus Station
+3326,87G8Q55C+,Coffee Shop
+3327,87G8Q55C+,Food & Drink Shop
+3328,87G8Q55C+,Other Great Outdoors
+3329,87G8Q57C+,Food & Drink Shop
+3330,87G8Q57F+,Breakfast Spot
+3331,87G8Q57J+,Neighborhood
+3332,87G8Q598+,Food & Drink Shop
+3333,87G8Q5C7+,Gym / Fitness Center
+3334,87G8Q5C7+,Movie Theater
+3335,87G8Q5FC+,Stadium
+3336,87G8Q5GG+,Home (private)
+3337,87G8Q5GP+,Candy Store
+3338,87G8Q5GQ+,Home (private)
+3339,87G8Q5HP+,Candy Store
+3340,87G8Q5HR+,Neighborhood
+3341,87G8Q5HR+,Other Great Outdoors
+3342,87G8Q5J2+,Home (private)
+3343,87G8Q5JW+,Bank
+3344,87G8Q5JW+,Road
+3345,87G8Q5M3+,Bank
+3346,87G8Q5M7+,Building
+3347,87G8Q5M7+,Food & Drink Shop
+3348,87G8Q5M8+,Department Store
+3349,87G8Q5M9+,Department Store
+3350,87G8Q5MR+,Church
+3351,87G8Q5P3+,Drugstore / Pharmacy
+3352,87G8Q5PR+,Beach
+3353,87G8Q5PR+,Church
+3354,87G8Q5PV+,Beach
+3355,87G8Q5Q3+,Deli / Bodega
+3356,87G8Q5Q3+,Moving Target
+3357,87G8Q5Q3+,Park
+3358,87G8Q5R2+,Home (private)
+3359,87G8Q5R3+,Deli / Bodega
+3360,87G8Q5RV+,Beach
+3361,87G8Q5RV+,Harbor / Marina
+3362,87G8Q5RW+,Neighborhood
+3363,87G8Q5RX+,Park
+3364,87G8Q63V+,Community College
+3365,87G8Q64W+,Home (private)
+3366,87G8Q657+,Bank
+3367,87G8Q666+,Home (private)
+3368,87G8Q66J+,Drugstore / Pharmacy
+3369,87G8Q67H+,Bakery
+3370,87G8Q67H+,Bar
+3371,87G8Q67J+,Church
+3372,87G8Q68J+,Church
+3373,87G8Q6HF+,Bakery
+3374,87G8Q6HF+,Mall
+3375,87G8Q6J4+,Bar
+3376,87G8Q6J4+,General Travel
+3377,87G8Q6J4+,Restaurant
+3378,87G8Q6J4+,Road
+3379,87G8Q6J6+,Home (private)
+3380,87G8Q6JF+,Bookstore
+3381,87G8Q6JF+,Café
+3382,87G8Q6P6+,Road
+3383,87G8Q6Q4+,Other Great Outdoors
+3384,87G8Q6Q5+,Other Great Outdoors
+3385,87G8Q6R2+,Park
+3386,87G8Q6R3+,Park
+3387,87G8Q6R5+,Stadium
+3388,87G8Q6X4+,Bridge
+3389,87G8Q73X+,Gym / Fitness Center
+3390,87G8Q767+,Neighborhood
+3391,87G8Q774+,Road
+3392,87G8Q783+,Deli / Bodega
+3393,87G8Q783+,Neighborhood
+3394,87G8Q784+,Drugstore / Pharmacy
+3395,87G8Q784+,Neighborhood
+3396,87G8Q78M+,Road
+3397,87G8Q792+,Train Station
+3398,87G8Q7F8+,Coffee Shop
+3399,87G8Q7GX+,Café
+3400,87G8Q7GX+,Medical Center
+3401,87G8Q7GX+,Parking
+3402,87G8Q7JJ+,Home (private)
+3403,87G8Q7QW+,Department Store
+3404,87G8Q7RV+,Neighborhood
+3405,87G8Q8Q7+,City
+3406,87G8Q8R7+,City
+3407,87G8Q8W2+,Train Station
+3408,87G8R222+,Other Great Outdoors
+3409,87G8R224+,Automotive Shop
+3410,87G8R224+,Donut Shop
+3411,87G8R224+,Gas Station / Garage
+3412,87G8R22J+,Bar
+3413,87G8R22J+,Food & Drink Shop
+3414,87G8R22J+,Park
+3415,87G8R22P+,Deli / Bodega
+3416,87G8R22R+,Food & Drink Shop
+3417,87G8R22R+,Plaza
+3418,87G8R22R+,Residential Building (Apartment / Condo)
+3419,87G8R22R+,Subway
+3420,87G8R235+,Burrito Place
+3421,87G8R23J+,Convenience Store
+3422,87G8R23J+,Deli / Bodega
+3423,87G8R23M+,Bakery
+3424,87G8R23M+,Bank
+3425,87G8R23M+,Burger Joint
+3426,87G8R23M+,Drugstore / Pharmacy
+3427,87G8R23M+,Food & Drink Shop
+3428,87G8R23M+,Miscellaneous Shop
+3429,87G8R23M+,Neighborhood
+3430,87G8R23M+,Pizza Place
+3431,87G8R23M+,Residential Building (Apartment / Condo)
+3432,87G8R23P+,Church
+3433,87G8R23V+,Food
+3434,87G8R242+,Gas Station / Garage
+3435,87G8R24M+,Bar
+3436,87G8R24P+,Coffee Shop
+3437,87G8R24R+,College Academic Building
+3438,87G8R24R+,Park
+3439,87G8R24X+,College Academic Building
+3440,87G8R256+,Movie Theater
+3441,87G8R25P+,Bus Station
+3442,87G8R25Q+,College Academic Building
+3443,87G8R25Q+,University
+3444,87G8R25R+,College Academic Building
+3445,87G8R25X+,Gym / Fitness Center
+3446,87G8R25X+,Movie Theater
+3447,87G8R266+,Home (private)
+3448,87G8R269+,Gym / Fitness Center
+3449,87G8R26P+,Church
+3450,87G8R26Q+,College Academic Building
+3451,87G8R26Q+,University
+3452,87G8R26R+,Southern / Soul Food Restaurant
+3453,87G8R26X+,Bank
+3454,87G8R26X+,Subway
+3455,87G8R278+,Coffee Shop
+3456,87G8R278+,Mall
+3457,87G8R27P+,Government Building
+3458,87G8R27R+,American Restaurant
+3459,87G8R289+,Food & Drink Shop
+3460,87G8R28R+,Building
+3461,87G8R28R+,Neighborhood
+3462,87G8R28R+,Subway
+3463,87G8R29Q+,BBQ Joint
+3464,87G8R29R+,Food & Drink Shop
+3465,87G8R29X+,College Academic Building
+3466,87G8R29X+,University
+3467,87G8R2C5+,Food & Drink Shop
+3468,87G8R2C6+,Neighborhood
+3469,87G8R2CC+,College Academic Building
+3470,87G8R2CR+,American Restaurant
+3471,87G8R2CW+,Subway
+3472,87G8R2FF+,Burger Joint
+3473,87G8R2FF+,Pizza Place
+3474,87G8R2FG+,Food & Drink Shop
+3475,87G8R2FW+,General Entertainment
+3476,87G8R2FW+,Home (private)
+3477,87G8R2GF+,Travel Lounge
+3478,87G8R2GG+,Candy Store
+3479,87G8R2GV+,Athletic & Sport
+3480,87G8R2GV+,Gym / Fitness Center
+3481,87G8R2GV+,Park
+3482,87G8R2GW+,Athletic & Sport
+3483,87G8R2GW+,Park
+3484,87G8R2GW+,Scenic Lookout
+3485,87G8R2GX+,Bank
+3486,87G8R2GX+,Bus Station
+3487,87G8R2GX+,Food & Drink Shop
+3488,87G8R2GX+,General Travel
+3489,87G8R2GX+,Scenic Lookout
+3490,87G8R2GX+,Subway
+3491,87G8R2H6+,Home (private)
+3492,87G8R2HF+,Home (private)
+3493,87G8R2HH+,Gas Station / Garage
+3494,87G8R2HX+,Scenic Lookout
+3495,87G8R2VG+,Office
+3496,87G8R2WM+,Home (private)
+3497,87G8R2X2+,City
+3498,87G8R2X2+,Other Great Outdoors
+3499,87G8R323+,Gym / Fitness Center
+3500,87G8R324+,Bar
+3501,87G8R324+,Office
+3502,87G8R324+,Sandwich Place
+3503,87G8R329+,Home (private)
+3504,87G8R334+,Park
+3505,87G8R335+,Deli / Bodega
+3506,87G8R335+,Home (private)
+3507,87G8R336+,Bus Station
+3508,87G8R336+,Drugstore / Pharmacy
+3509,87G8R336+,Other Great Outdoors
+3510,87G8R336+,Subway
+3511,87G8R337+,Bus Station
+3512,87G8R337+,Food & Drink Shop
+3513,87G8R337+,General Travel
+3514,87G8R33C+,Bridge
+3515,87G8R33H+,Office
+3516,87G8R342+,Deli / Bodega
+3517,87G8R343+,Neighborhood
+3518,87G8R344+,Neighborhood
+3519,87G8R344+,Office
+3520,87G8R345+,Deli / Bodega
+3521,87G8R345+,General Entertainment
+3522,87G8R345+,Office
+3523,87G8R345+,Road
+3524,87G8R346+,Train Station
+3525,87G8R34X+,Office
+3526,87G8R352+,Gym / Fitness Center
+3527,87G8R353+,American Restaurant
+3528,87G8R353+,Coffee Shop
+3529,87G8R353+,Gym / Fitness Center
+3530,87G8R353+,Neighborhood
+3531,87G8R353+,Road
+3532,87G8R353+,Southern / Soul Food Restaurant
+3533,87G8R353+,Subway
+3534,87G8R354+,Neighborhood
+3535,87G8R364+,Coffee Shop
+3536,87G8R369+,Home (private)
+3537,87G8R36R+,General Travel
+3538,87G8R36R+,Neighborhood
+3539,87G8R374+,Music Venue
+3540,87G8R375+,Home (private)
+3541,87G8R375+,Music Venue
+3542,87G8R37Q+,Neighborhood
+3543,87G8R37R+,Neighborhood
+3544,87G8R383+,Salon / Barbershop
+3545,87G8R385+,Church
+3546,87G8R387+,Plaza
+3547,87G8R38J+,Subway
+3548,87G8R39Q+,Subway
+3549,87G8R39V+,Home (private)
+3550,87G8R3CQ+,Deli / Bodega
+3551,87G8R3F4+,Road
+3552,87G8R3F4+,Subway
+3553,87G8R3F5+,Neighborhood
+3554,87G8R3F5+,Residential Building (Apartment / Condo)
+3555,87G8R3G2+,Deli / Bodega
+3556,87G8R3G2+,Food & Drink Shop
+3557,87G8R3G2+,Post Office
+3558,87G8R3G2+,Salon / Barbershop
+3559,87G8R3G3+,Bus Station
+3560,87G8R3G3+,Deli / Bodega
+3561,87G8R3G3+,Laundry Service
+3562,87G8R3G3+,Movie Theater
+3563,87G8R3G3+,University
+3564,87G8R3GF+,Bar
+3565,87G8R3GG+,Government Building
+3566,87G8R3GH+,City
+3567,87G8R3GH+,Neighborhood
+3568,87G8R3GH+,Other Great Outdoors
+3569,87G8R3H2+,Bar
+3570,87G8R3H2+,Italian Restaurant
+3571,87G8R3H3+,Arcade
+3572,87G8R3H3+,Deli / Bodega
+3573,87G8R3H3+,Laundry Service
+3574,87G8R3H3+,Residential Building (Apartment / Condo)
+3575,87G8R3H6+,Residential Building (Apartment / Condo)
+3576,87G8R3H8+,Bridge
+3577,87G8R3HF+,Bar
+3578,87G8R3HF+,Stadium
+3579,87G8R3HF+,Subway
+3580,87G8R3HG+,Bar
+3581,87G8R3J5+,Subway
+3582,87G8R3JM+,Parking
+3583,87G8R3JM+,School
+3584,87G8R3JP+,School
+3585,87G8R3M3+,Deli / Bodega
+3586,87G8R3M3+,Donut Shop
+3587,87G8R3M3+,Latin American Restaurant
+3588,87G8R3M4+,Bank
+3589,87G8R3M4+,Deli / Bodega
+3590,87G8R3M4+,Fast Food Restaurant
+3591,87G8R3M5+,Home (private)
+3592,87G8R3MM+,Deli / Bodega
+3593,87G8R3MM+,Food & Drink Shop
+3594,87G8R3MM+,Residential Building (Apartment / Condo)
+3595,87G8R3MM+,School
+3596,87G8R3MP+,Bus Station
+3597,87G8R3MP+,Deli / Bodega
+3598,87G8R3MP+,Food & Drink Shop
+3599,87G8R3MP+,Residential Building (Apartment / Condo)
+3600,87G8R3PF+,Church
+3601,87G8R3Q4+,Building
+3602,87G8R3R4+,Medical Center
+3603,87G8R3R5+,Gym / Fitness Center
+3604,87G8R3R5+,Medical Center
+3605,87G8R3R6+,American Restaurant
+3606,87G8R3R6+,Subway
+3607,87G8R3RM+,Residential Building (Apartment / Condo)
+3608,87G8R3V6+,Bank
+3609,87G8R3V7+,General Entertainment
+3610,87G8R3W5+,Other Great Outdoors
+3611,87G8R3W5+,Park
+3612,87G8R3WC+,Bridge
+3613,87G8R3WF+,Bridge
+3614,87G8R3X6+,Bus Station
+3615,87G8R3X7+,Neighborhood
+3616,87G8R3X8+,Gym / Fitness Center
+3617,87G8R3X9+,Salon / Barbershop
+3618,87G8R3XQ+,Subway
+3619,87G8R3XQ+,Train Station
+3620,87G8R3XX+,Neighborhood
+3621,87G8R49V+,Other Great Outdoors
+3622,87G8R4CR+,Home (private)
+3623,87G8R4F4+,Convenience Store
+3624,87G8R4F4+,Neighborhood
+3625,87G8R4F4+,Residential Building (Apartment / Condo)
+3626,87G8R4F4+,Subway
+3627,87G8R4F8+,Home (private)
+3628,87G8R4FV+,Food & Drink Shop
+3629,87G8R4GP+,Food & Drink Shop
+3630,87G8R4GV+,Building
+3631,87G8R4GV+,Electronics Store
+3632,87G8R4HX+,Residential Building (Apartment / Condo)
+3633,87G8R4JH+,Train Station
+3634,87G8R4JJ+,Train Station
+3635,87G8R4M7+,School
+3636,87G8R4MF+,Bus Station
+3637,87G8R4MG+,Gym / Fitness Center
+3638,87G8R4MM+,Train Station
+3639,87G8R4MQ+,Diner
+3640,87G8R4MQ+,Drugstore / Pharmacy
+3641,87G8R4MQ+,Food & Drink Shop
+3642,87G8R4MQ+,Neighborhood
+3643,87G8R4MQ+,Pizza Place
+3644,87G8R4MQ+,Subway
+3645,87G8R4PQ+,Coffee Shop
+3646,87G8R4QC+,Neighborhood
+3647,87G8R4QG+,Road
+3648,87G8R4QP+,Bar
+3649,87G8R4QQ+,Neighborhood
+3650,87G8R4QQ+,Plaza
+3651,87G8R4QR+,American Restaurant
+3652,87G8R4QR+,Plaza
+3653,87G8R4RG+,Subway
+3654,87G8R4RR+,Home (private)
+3655,87G8R4RV+,Residential Building (Apartment / Condo)
+3656,87G8R4X8+,Coffee Shop
+3657,87G8R4XC+,Zoo
+3658,87G8R52C+,Bridge
+3659,87G8R56W+,Bar
+3660,87G8R587+,Road
+3661,87G8R59W+,Road
+3662,87G8R5FJ+,Neighborhood
+3663,87G8R5FQ+,Home (private)
+3664,87G8R5G6+,Hardware Store
+3665,87G8R5GG+,Home (private)
+3666,87G8R5GH+,Donut Shop
+3667,87G8R5HJ+,Medical Center
+3668,87G8R5JF+,Italian Restaurant
+3669,87G8R5PG+,Home (private)
+3670,87G8R5WG+,Home (private)
+3671,87G8R6W7+,Neighborhood
+3672,87G8V22H+,Asian Restaurant
+3673,87G8V22H+,City
+3674,87G8V22H+,Other Great Outdoors
+3675,87G8V22X+,Bridge
+3676,87G8V24M+,Fast Food Restaurant
+3677,87G8V266+,Other Great Outdoors
+3678,87G8V27F+,Coffee Shop
+3679,87G8V27Q+,Bagel Shop
+3680,87G8V29M+,Molecular Gastronomy Restaurant
+3681,87G8V29M+,River
+3682,87G8V2CV+,Gym / Fitness Center
+3683,87G8V2H8+,Medical Center
+3684,87G8V2QF+,Medical Center
+3685,87G8V2WF+,Mexican Restaurant
+3686,87G8V2WG+,Bank
+3687,87G8V2WG+,Sandwich Place
+3688,87G8V2WH+,Bank
+3689,87G8V323+,Other Great Outdoors
+3690,87G8V325+,Café
+3691,87G8V329+,Home (private)
+3692,87G8V329+,University
+3693,87G8V337+,Bar
+3694,87G8V33V+,School
+3695,87G8V33W+,School
+3696,87G8V34C+,Subway
+3697,87G8V34X+,Subway
+3698,87G8V358+,Subway
+3699,87G8V368+,Park
+3700,87G8V369+,Home (private)
+3701,87G8V36F+,Subway
+3702,87G8V36X+,Subway
+3703,87G8V36X+,Train Station
+3704,87G8V37F+,Gym / Fitness Center
+3705,87G8V37X+,Train Station
+3706,87G8V38C+,Diner
+3707,87G8V38C+,Restaurant
+3708,87G8V38F+,Subway
+3709,87G8V38G+,Neighborhood
+3710,87G8V39H+,Church
+3711,87G8V39H+,Neighborhood
+3712,87G8V39M+,Subway
+3713,87G8V39X+,Residential Building (Apartment / Condo)
+3714,87G8V3CH+,Park
+3715,87G8V3FQ+,Train Station
+3716,87G8V3FR+,Coffee Shop
+3717,87G8V3FR+,Department Store
+3718,87G8V3FR+,Subway
+3719,87G8V3GR+,Neighborhood
+3720,87G8V3GV+,Home (private)
+3721,87G8V3HH+,Train Station
+3722,87G8V3JR+,Gym / Fitness Center
+3723,87G8V3PQ+,Drugstore / Pharmacy
+3724,87G8V3PR+,Food & Drink Shop
+3725,87G8V3PV+,Home (private)
+3726,87G8V3PW+,Bar
+3727,87G8V3PW+,Deli / Bodega
+3728,87G8V3QQ+,Medical Center
+3729,87G8V3V4+,Office
+3730,87G8V3V5+,Office
+3731,87G8V3W4+,Office
+3732,87G8V3W5+,Office
+3733,87G8V436+,Building
+3734,87G8V437+,Neighborhood
+3735,87G8V438+,Home (private)
+3736,87G8V43J+,Gym / Fitness Center
+3737,87G8V44J+,Neighborhood
+3738,87G8V44V+,Bus Station
+3739,87G8V45V+,Train Station
+3740,87G8V464+,Gym / Fitness Center
+3741,87G8V465+,Office
+3742,87G8V465+,Train Station
+3743,87G8V466+,Medical Center
+3744,87G8V46X+,Neighborhood
+3745,87G8V473+,Gym / Fitness Center
+3746,87G8V483+,Coffee Shop
+3747,87G8V484+,Home (private)
+3748,87G8V484+,Subway
+3749,87G8V48R+,Gym / Fitness Center
+3750,87G8V48V+,Gym / Fitness Center
+3751,87G8V493+,Subway
+3752,87G8V496+,Residential Building (Apartment / Condo)
+3753,87G8V4CH+,Home (private)
+3754,87G8V4CM+,Subway
+3755,87G8V4F6+,Subway
+3756,87G8V4F7+,Subway
+3757,87G8V4H8+,Subway
+3758,87G8V4M2+,Bar
+3759,87G8V4MC+,Office
+3760,87G8V4MP+,Subway
+3761,87G8V4PC+,Bus Station
+3762,87G8V4PC+,Pizza Place
+3763,87G8V4PC+,Subway
+3764,87G8V4Q2+,Subway
+3765,87G8V4QQ+,Caribbean Restaurant
+3766,87G8V4QR+,Laundry Service
+3767,87G8V4RR+,Home (private)
+3768,87G8V4VQ+,Medical Center
+3769,87G8V4VV+,Caribbean Restaurant
+3770,87G8V4WC+,Neighborhood
+3771,87G8V4WF+,Coffee Shop
+3772,87G8V4WF+,Neighborhood
+3773,87G8V4WF+,Other Great Outdoors
+3774,87G8V4WH+,Salon / Barbershop
+3775,87G8V4WP+,Train Station
+3776,87G8V4WV+,Convenience Store
+3777,87G8V4XH+,Residential Building (Apartment / Condo)
+3778,87G8V4XJ+,Deli / Bodega
+3779,87G8V4XM+,Deli / Bodega
+3780,87G8V4XM+,Neighborhood
+3781,87G8V4XW+,Bus Station
+3782,87G8V4XW+,Subway
+3783,87G8V528+,Neighborhood
+3784,87G8V52C+,Neighborhood
+3785,87G8V52F+,Park
+3786,87G8V53F+,Bus Station
+3787,87G8V543+,Medical Center
+3788,87G8V565+,Neighborhood
+3789,87G8V57C+,Department Store
+3790,87G8V58C+,Mall
+3791,87G8V58C+,Other Great Outdoors
+3792,87G8V58F+,Fast Food Restaurant
+3793,87G8V58F+,Mall
+3794,87G8V58F+,Movie Theater
+3795,87G8V58G+,Home (private)
+3796,87G8V598+,Other Great Outdoors
+3797,87G8V59F+,Mall
+3798,87G8V5CC+,Neighborhood
+3799,87G8V5FC+,Neighborhood
+3800,87G8V5G7+,Home (private)
+3801,87G8V5H6+,Subway
+3802,87G8V5H7+,Outdoors & Recreation
+3803,87G8V5H8+,Neighborhood
+3804,87G8V5H8+,Outdoors & Recreation
+3805,87G8V5J8+,Outdoors & Recreation
+3806,87G8V5RH+,Food & Drink Shop
+3807,87G8V626+,Home (private)
+3808,87G8V636+,Bar
+3809,87G8V636+,Deli / Bodega
+3810,87G8V645+,Seafood Restaurant
+3811,87G8V6W4+,Food & Drink Shop
+3812,87G8V72J+,Home (private)
+3813,87G8W23J+,Medical Center
+3814,87G8W24F+,Home (private)
+3815,87G8W262+,Building
+3816,87G8W262+,Bus Station
+3817,87G8W263+,Building
+3818,87G8W267+,Bar
+3819,87G8W267+,Office
+3820,87G8W272+,Drugstore / Pharmacy
+3821,87G8W272+,Gas Station / Garage
+3822,87G8W273+,Pizza Place
+3823,87G8W292+,City
+3824,87G8W293+,Donut Shop
+3825,87G8W2CC+,Home (private)
+3826,87G8W2F2+,City
+3827,87G8W2F3+,City
+3828,87G8W2F3+,Neighborhood
+3829,87G8W2G3+,City
+3830,87G8W2G3+,Gym / Fitness Center
+3831,87G8W2G3+,Neighborhood
+3832,87G8W2H3+,Deli / Bodega
+3833,87G8W2H3+,Gym / Fitness Center
+3834,87G8W2J3+,Bank
+3835,87G8W2J3+,Fast Food Restaurant
+3836,87G8W2P3+,Food & Drink Shop
+3837,87G8W2PM+,Home (private)
+3838,87G8W2Q3+,Bar
+3839,87G8W2Q3+,Other Great Outdoors
+3840,87G8W2R4+,Coffee Shop
+3841,87G8W2V3+,City
+3842,87G8W2V3+,Other Great Outdoors
+3843,87G8W2WF+,Home (private)
+3844,87G8W3MX+,Gym / Fitness Center
+3845,87G8W3MX+,Residential Building (Apartment / Condo)
+3846,87G8W3PX+,Park
+3847,87G8W3PX+,Train Station
+3848,87G8W46X+,Train Station
+3849,87G8W49M+,Casino
+3850,87G8W49P+,Casino
+3851,87G8W4GV+,Mall
+3852,87G8W4GW+,Gym / Fitness Center
+3853,87G8W52M+,Department Store
+3854,87G8W5G6+,Train Station
+3855,87G8W5Q7+,Train Station
+3856,87G8W5R7+,City
+3857,87G8W668+,Train Station
+3858,87G8W669+,Other Great Outdoors
+3859,87G8W669+,Wings Joint
+3860,87G8W66C+,Movie Theater
+3861,87G8X2CQ+,Coffee Shop
+3862,87G8X2FM+,Home (private)
+3863,87G8X2FQ+,Convenience Store
+3864,87G8X2FQ+,Park
+3865,87G8X47V+,Mall
+3866,87G8X48G+,Bank
+3867,87G8X48V+,American Restaurant
+3868,87G8X48V+,Bar
+3869,87G8X499+,Building
+3870,87G8X4CC+,Medical Center
+3871,87G8X4FC+,Medical Center

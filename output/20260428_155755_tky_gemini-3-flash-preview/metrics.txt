@@ -1,0 +1,38 @@
+Evaluation Run: 20260428_155755
+Description: None
+Dataset: test_small.csv
+Model: gemini-3-flash-preview
+Num historical stays: 30
+Num context stays: 5
+Total predictions: 294
+
+--- Locality Prediction ---
+Acc@1: 0.3639
+Acc@3: 0.4660
+Acc@5: 0.5374
+MRR:   0.4291
+
+--- Activity Prediction ---
+Acc@1: 0.5068
+Acc@3: 0.6837
+Acc@5: 0.7381
+MRR:   0.5990
+
+--- Combined (Locality + Activity) ---
+Acc@1: 0.3095
+Acc@3: 0.4150
+Acc@5: 0.4762
+MRR:   0.3739
+
+--- Token Usage ---
+Total API calls: 294
+Total input tokens: 303588
+Total output tokens: 52137
+Total tokens: 355725
+Avg input tokens per call: 1032.6
+Avg output tokens per call: 177.3
+Avg total tokens per call: 1209.9
+
+--- Timing ---
+Total time: 609.67s
+Time per call: 2.07s
